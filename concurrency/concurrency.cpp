@@ -33,6 +33,7 @@ int main() {
     // std::thread my_thread((background_task())); // Вариант решения 1 
     std::thread my_thread{background_task()}; // Вариант решения 1 
     my_thread.join();
+    my_thread.joinable();
     return 0;
 }
 
