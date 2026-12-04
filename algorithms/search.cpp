@@ -110,6 +110,27 @@ int right_binary_search(std::vector<int> &data, int target) {
         }
     }
     return result;
+}
+
+int right_binary_search_1(std::vector<int> &data, int target) {
+    size_t n = data.size();
+    int left = 0;
+    int right = n - 1;
+    int result = 0;
+    while (left <= right) {
+        int mid = (right - left) / 2 + left;
+        if (data[mid] > target) {
+            right = mid - 1;
+        } else if (data[mid] < target)
+        {
+            result = mid; // заглушка, если нет элемента в списке
+            left = mid + 1;
+        } else {
+            result = mid;
+            left = mid + 1;
+        }
+    }
+    return result + 1;
 } 
 
 std::string binary_search(std::vector<std::string> &data, std::string target) {
@@ -134,12 +155,17 @@ std::string binary_search(std::vector<std::string> &data, std::string target) {
 int main() {
     size_t n;
     std::cin >> n;
-    std::vector<std::string> arr(n);
-    for (std::string &x : arr)
+    std::vector<int> arr(n);
+    for (int &x : arr)
 		std::cin >> x;
-    std::string target;
-    std::cin >> target;
-    std::cout << binary_search(arr, target) << std::endl;
+    int number_queries;
+    std::cin >> number_queries;
+    for (int i = 0; i < number_queries; ++i) {
+        int t;
+        std::cin >> t;
+        std::cout << right_binary_search_1(arr, t) << std::endl;
+    }
+
 
     return 0;
 }
