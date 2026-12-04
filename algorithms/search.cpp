@@ -20,13 +20,6 @@ void find_min_max(std::vector<int> &data) {
     std::cout << max;
 }
 
-
-// {1 -> 3, 2 -> 5}
-struct Counter {
-    int key;
-    size_t value;
-};
-
 void find_most_frequent_element(std::vector<int> &data) {
     int max_count = 1;
     int max_count_el = data[0];
@@ -59,12 +52,34 @@ size_t local_min(std::vector<int> &data) {
     return count;
 }
 
+void binary_search(std::vector<int> &data, int target) {
+    size_t n = data.size();
+    int left = 0;
+    int right = n - 1;
+    while (left < right) {
+        int mid = (right - left) / 2 + left;
+        std::cout << "mid = " << mid << std::endl;
+        if (data[mid] > target) {
+            right = mid - 1;
+        } else if (data[mid] < target)
+        {
+            left = mid + 1;
+        } else {
+            std::cout << mid;
+            break;
+        }
+    }
+}
+
+
 int main() {
     size_t n;
     std::cin >> n;
     std::vector<int> arr(n);
     for (int &x : arr)
 		std::cin >> x;
-    std::cout << local_min(arr);
+    int target;
+    std::cin >> target;
+    binary_search(arr, target);
     return 0;
 }
