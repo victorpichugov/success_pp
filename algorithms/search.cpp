@@ -2,6 +2,7 @@
 #include <iostream>
 #include <vector>
 #include <algorithm>
+#include <string>
 
 int linear_search(std::vector<int> &data, int target) {
     auto it = std::find(data.begin(), data.end(), target); // это итератор, а не индекс
@@ -56,7 +57,7 @@ void binary_search(std::vector<int> &data, int target) {
     size_t n = data.size();
     int left = 0;
     int right = n - 1;
-    while (left < right) {
+    while (left <= right) {
         int mid = (right - left) / 2 + left;
         std::cout << "mid = " << mid << std::endl;
         if (data[mid] > target) {
@@ -71,15 +72,74 @@ void binary_search(std::vector<int> &data, int target) {
     }
 }
 
+int left_binary_search(std::vector<int> &data, int target) {
+    size_t n = data.size();
+    int left = 0;
+    int right = n - 1;
+    int result = 0;
+    while (left <= right) {
+        int mid = (right - left) / 2 + left;
+        if (data[mid] > target) {
+            right = mid - 1;
+        } else if (data[mid] < target)
+        {
+            left = mid + 1;
+        } else {
+            result = mid;
+            right = mid - 1;
+        }
+    }
+    return result;
+}
+
+int right_binary_search(std::vector<int> &data, int target) {
+    size_t n = data.size();
+    int left = 0;
+    int right = n - 1;
+    int result = 0;
+    while (left <= right) {
+        int mid = (right - left) / 2 + left;
+        if (data[mid] > target) {
+            right = mid - 1;
+        } else if (data[mid] < target)
+        {
+            left = mid + 1;
+        } else {
+            result = mid;
+            left = mid + 1;
+        }
+    }
+    return result;
+} 
+
+std::string binary_search(std::vector<std::string> &data, std::string target) {
+    size_t n = data.size();
+    int left = 0;
+    int right = n - 1;
+    std::string result = "NO";
+    while (left <= right) {
+        int mid = (right - left) / 2 + left;
+        if (data[mid] > target) {
+            right = mid - 1;
+        } else if (data[mid] < target)
+        {
+            left = mid + 1;
+        } else {
+            return "YES";
+        }
+    }
+    return result;
+}
 
 int main() {
     size_t n;
     std::cin >> n;
-    std::vector<int> arr(n);
-    for (int &x : arr)
+    std::vector<std::string> arr(n);
+    for (std::string &x : arr)
 		std::cin >> x;
-    int target;
+    std::string target;
     std::cin >> target;
-    binary_search(arr, target);
+    std::cout << binary_search(arr, target) << std::endl;
+
     return 0;
 }
