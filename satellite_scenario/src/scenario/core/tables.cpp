@@ -94,7 +94,9 @@ std::vector<CoordGroup> AsCoordTables(const std::string& label, const Table& sou
     for (std::size_t column = 0; column < columns.size(); ++column) {
       const std::string& source_column =
           coordinate_names[columns.size() * group + column];
-      if (group == 0) {
+      // Julia: names[group] = String(coordNames[N*(group-1)+1]) — имя первой
+      // колонки группы.
+      if (column == 0) {
         group_name = source_column;
       }
       const std::vector<double>& values = source.Column(source_column);

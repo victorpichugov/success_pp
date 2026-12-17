@@ -97,12 +97,14 @@ class Simulator {
   std::int64_t AddTransmitter(const Vec3& mounting_location, const Vec3& mounting_angles,
                               std::int64_t parent_sim_id, int parent_type, double frequency,
                               double bit_rate, double power, double system_loss,
-                              int antenna_type = 1, int antenna_pattern_resolution = 1);
+                              int antenna_type = 1, int antenna_pattern_resolution = 1,
+                              const std::optional<Table>& antenna = std::nullopt);
   std::int64_t AddReceiver(const Vec3& mounting_location, const Vec3& mounting_angles,
                            std::int64_t parent_sim_id, int parent_type, double required_eb_no,
                            double gain_to_noise_temperature_ratio, double system_loss,
                            double pre_receiver_loss, int antenna_type = 1,
-                           int antenna_pattern_resolution = 1);
+                           int antenna_pattern_resolution = 1,
+                           const std::optional<Table>& antenna = std::nullopt);
   std::int64_t AddAccess(const std::vector<std::int64_t>& sequence,
                          const std::vector<std::int64_t>& node_type);
   std::int64_t AddLink(const std::vector<std::int64_t>& sequence,
@@ -120,6 +122,9 @@ class Simulator {
   int FindGroundStationIndex(std::int64_t id) const;
   int FindPlatformIndex(std::int64_t id) const;
   int FindGimbalIndex(std::int64_t id) const;
+  int FindConicalSensorIndex(std::int64_t id) const;
+  int FindTransmitterIndex(std::int64_t id) const;
+  int FindReceiverIndex(std::int64_t id) const;
   // _resolve_parent_link: бросает ScenarioError при неизвестном типе/родителе.
   struct ParentLinks {
     std::int64_t parent_sim_id = 0;
@@ -248,6 +253,7 @@ class Simulator {
   void ComputeConicalSensorHistories();
   void ComputeTransmitterHistories();
   void ComputeReceiverHistories();
+  void ComputeRotationalStateHistories();
 
   // Истории доступа/трасс/FOV/затмений.
   void CalculateAccessStateHistory();

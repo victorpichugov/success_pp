@@ -132,7 +132,6 @@ void TwoBodyKeplerian::Propagate(const std::vector<DateTime>& times,
   const double cos_incl = std::cos(inclination_);
   const double e_over_p = eccentricity_ * specific_angular_momentum_ / semi_latus_rectum_;
 
-  TwoBodyKeplerian* self = this;
   for (std::size_t i = 0; i < n; ++i) {
     const double seconds_from_initial_time =
         static_cast<double>(times[i] - periapsis_time_before_initial_time_) / 1000.0;
@@ -175,7 +174,6 @@ void TwoBodyKeplerian::Propagate(const std::vector<DateTime>& times,
     velocity_history->at(2, i) = radial_velocity * r_cap_z +
                                  tangential_velocity * theta_cap_z;
   }
-  (void)self;
 }
 
 void TwoBodyKeplerian::Step(const std::vector<DateTime>& times, Matrix* position_history,

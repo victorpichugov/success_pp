@@ -400,6 +400,9 @@ class FieldOfView {
   int num_contour_points() const { return num_contour_points_; }
   Matrix& contour() { return contour_; }
   const Matrix& contour() const { return contour_; }
+  // ContourHistory: контур по каждой выборке (numContourPoints x 3).
+  std::vector<Matrix>& contour_history() { return contour_history_; }
+  const std::vector<Matrix>& contour_history() const { return contour_history_; }
   int num_intervals() const { return num_intervals_; }
   void set_num_intervals(int value) { num_intervals_ = value; }
   SimIntervals& intervals() { return intervals_; }
@@ -412,6 +415,7 @@ class FieldOfView {
   bool previous_status_ = false;
   int num_contour_points_ = 40;
   Matrix contour_;
+  std::vector<Matrix> contour_history_;
   int num_intervals_ = 0;
   SimIntervals intervals_;
 };

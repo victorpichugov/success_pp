@@ -12,6 +12,7 @@
 #define SCENARIO_SATELLITE_SCENARIO_H_
 
 #include <cstdint>
+#include <functional>
 #include <memory>
 #include <optional>
 #include <string>
@@ -114,6 +115,50 @@ struct GimbalOptions {
   std::optional<std::string> name;
 };
 
+// so_satellite_scenario.jl: _CONICAL_SENSOR_OPTIONS (значения по умолчанию —
+// p-code conicalSensor: MaxViewAngle = 30 градусов).
+struct ConicalSensorOptions {
+  Vec3 mounting_location;
+  Vec3 mounting_angles;
+  double max_view_angle = 30.0;
+};
+
+// _TRANSMITTER_OPTIONS: Frequency = 14e9, BitRate = 10, Power = 17,
+// SystemLoss = 5, Antenna = nothing, AntennaType = 1, AntennaPatternResolution = 1.
+struct TransmitterScenarioOptions {
+  Vec3 mounting_location;
+  Vec3 mounting_angles;
+  double frequency = 14e9;
+  double bit_rate = 10.0;
+  double power = 17.0;
+  double system_loss = 5.0;
+  std::optional<Table> antenna;
+  int antenna_type = 1;
+  int antenna_pattern_resolution = 1;
+};
+
+// _RECEIVER_OPTIONS: GainToNoiseTemperatureRatio = 3, RequiredEbNo = 10,
+// SystemLoss = 5, PreReceiverLoss = 3, Antenna = nothing, AntennaType = 1,
+// AntennaPatternResolution = 1.
+struct ReceiverScenarioOptions {
+  Vec3 mounting_location;
+  Vec3 mounting_angles;
+  double gain_to_noise_temperature_ratio = 3.0;
+  double required_eb_no = 10.0;
+  double system_loss = 5.0;
+  double pre_receiver_loss = 3.0;
+  std::optional<Table> antenna;
+  int antenna_type = 1;
+  int antenna_pattern_resolution = 1;
+};
+
+// _ECLIPSE_OPTIONS: EclipseModel = "dual-cone" | "cylindrical",
+// IncludeLunarEclipse = false.
+struct EclipseScenarioOptions {
+  std::string eclipse_model = "dual-cone";
+  bool include_lunar_eclipse = false;
+};
+
 struct PlatformOptions {
   std::optional<DateTime> start_time;
   std::optional<std::string> name;
@@ -130,14 +175,29 @@ struct PlatformOptions {
 
 // Родитель гироблока: объект-наследник (Satellite/GroundStation/Gimbal/Platform)
 // по ссылке или его ID (_gimbal_parent).
+// type = 0 означает «определить по SimID» (_node_type / _gimbal_parent).
 struct MountedObjectRef {
   std::int64_t id = 0;
   int type = 0;  // ObjectType
 
   MountedObjectRef() = default;
-  MountedObjectRef(std::int64_t object_id, int object_type)
+  MountedObjectRef(std::int64_t object_id, int object_type = 0)
       : id(object_id), type(object_type) {}
 };
+
+// so_satellite_scenario.jl: _asset_ref — ссылка на актив для фабрик вложенных
+// активов (conicalSensor/transmitter/receiver/access/link/eclipse/fieldOfView):
+// объект, SimID (type = 0 -> _node_type) или пара (id, type).
+using AssetRef = MountedObjectRef;
+
+// so_satellite_scenario.jl: _asset_node_type — ссылка на объект актива.
+MountedObjectRef AssetRefOf(const Satellite& object);
+MountedObjectRef AssetRefOf(const GroundStation& object);
+MountedObjectRef AssetRefOf(const ConicalSensor& object);
+MountedObjectRef AssetRefOf(const Gimbal& object);
+MountedObjectRef AssetRefOf(const Transmitter& object);
+MountedObjectRef AssetRefOf(const Receiver& object);
+MountedObjectRef AssetRefOf(const Platform& object);
 
 // so_satellite_scenario.jl: OMM -> TLE (_omm_as_tle).
 struct OmmRecord {
@@ -312,6 +372,44 @@ class SatelliteScenario {
   std::shared_ptr<Gimbal> gimbal(const MountedObjectRef& parent,
                                        const GimbalOptions& options = {});
 
+  // === Вложенные активы (so_satellite_scenario.jl, p-code conicalSensor/
+  // transmitter/receiver): parent — объект, SimID (тип определяется по
+  // SimID, _node_type) или пара (id, type). ===
+  std::shared_ptr<ConicalSensor> conicalSensor(
+      std::int64_t parent_id, const ConicalSensorOptions& options = {});
+  std::shared_ptr<ConicalSensor> conicalSensor(
+      const AssetRef& parent, const ConicalSensorOptions& options = {});
+
+  std::shared_ptr<Transmitter> transmitter(
+      std::int64_t parent_id, const TransmitterScenarioOptions& options = {});
+  std::shared_ptr<Transmitter> transmitter(
+      const AssetRef& parent, const TransmitterScenarioOptions& options = {});
+
+  std::shared_ptr<Receiver> receiver(std::int64_t parent_id,
+                                     const ReceiverScenarioOptions& options = {});
+  std::shared_ptr<Receiver> receiver(const AssetRef& parent,
+                                     const ReceiverScenarioOptions& options = {});
+
+  // === Анализы: access / link / eclipse / fieldOfView ===
+  // access: узлы — типы 1, 2, 3, 7; link: первый узел — передатчик (5),
+  // последний — приёмник (6), промежуточные — 5 или 6.
+  std::shared_ptr<Access> access(const std::vector<AssetRef>& refs);
+  std::shared_ptr<Link> link(const std::vector<AssetRef>& refs);
+  std::shared_ptr<Eclipse> eclipse(std::int64_t source_id,
+                                   const EclipseScenarioOptions& options = {});
+  std::shared_ptr<Eclipse> eclipse(const AssetRef& source,
+                                   const EclipseScenarioOptions& options = {});
+  std::shared_ptr<FieldOfView> fieldOfView(std::int64_t sensor_id);
+  std::shared_ptr<FieldOfView> fieldOfView(const AssetRef& source);
+
+  // Списки анализов сценария (Accesses/AccessMap, Links/LinkMap).
+  const std::vector<std::shared_ptr<Access>>& Accesses() const { return accesses_; }
+  const std::vector<std::shared_ptr<Link>>& Links() const { return links_; }
+  const std::vector<std::vector<std::int64_t>>& access_map() const {
+    return access_map_;
+  }
+  const std::vector<std::vector<std::int64_t>>& link_map() const { return link_map_; }
+
   // === platform(...) ===
   std::shared_ptr<Platform> platform(const Trajectory& trajectory,
                                            const PlatformOptions& options = {});
@@ -323,6 +421,11 @@ class SatelliteScenario {
   std::shared_ptr<Platform> platformFromTable(const Table& position_table,
                                               const Table& velocity_table,
                                               const PlatformOptions& options = {});
+  // Группы координат в positionTable (широта/долгота в градусах) -> платформы;
+  // velocity/attitude — таблицы-компаньоны (_platform_companion_tables).
+  std::vector<std::shared_ptr<Platform>> platformsFromTable(
+      const Table& position_table, const std::optional<Table>& velocity_table,
+      const std::optional<Table>& attitude_table, const PlatformOptions& options = {});
 
   // === walkerDelta / walkerStar ===
   std::vector<std::shared_ptr<Satellite>> WalkerDelta(double r, double i, int T, int P,
@@ -361,13 +464,61 @@ class SatelliteScenario {
                              const DateTime& old_stop_time, bool old_using_default_times,
                              bool old_need_to_simulate);
   void ExtendDefaultWindow(double period_seconds, double sample_seconds);
+  // Перегрузки _extend_default_window! по типу пропагатора (period/sample —
+  // как в Julia: TBK/SGP4/SDP4 — период/99, эфемериды/Trajectory — секунды).
+  void ExtendDefaultWindow(const TwoBodyKeplerian& propagator);
+  void ExtendDefaultWindowTle(double mean_motion_rad_min);
+  void ExtendDefaultWindowEphemeris(const DateTime& stop_time);
+  void ExtendDefaultWindowTrajectory(const Table& position_table);
   void ApplySatelliteVisuals(Satellite* satellite, int index, int n,
                              const SatelliteOptions& options);
-  std::shared_ptr<Satellite> AddSatellite(std::shared_ptr<Satellite> satellite,
+  // _add_satellite!: adder создаёт спутник в Simulator (addSatellite!),
+  // window — параметры пропагатора для _extend_default_window!
+  // (период считается после _adopt_default_times!, как в Julia).
+  struct SatelliteWindow {
+    enum class Kind { kTwoBody, kTle, kEphemeris, kInfinite };
+    Kind kind = Kind::kInfinite;
+    double semi_major_axis = 0.0;
+    double mean_motion_rad_min = 0.0;
+    DateTime ephemeris_stop_time;
+
+    static SatelliteWindow TwoBody(double semi_major_axis) {
+      SatelliteWindow window;
+      window.kind = Kind::kTwoBody;
+      window.semi_major_axis = semi_major_axis;
+      return window;
+    }
+    static SatelliteWindow Tle(double mean_motion_rad_min) {
+      SatelliteWindow window;
+      window.kind = Kind::kTle;
+      window.mean_motion_rad_min = mean_motion_rad_min;
+      return window;
+    }
+    static SatelliteWindow Ephemeris(const DateTime& stop_time) {
+      SatelliteWindow window;
+      window.kind = Kind::kEphemeris;
+      window.ephemeris_stop_time = stop_time;
+      return window;
+    }
+    static SatelliteWindow Infinite() { return SatelliteWindow{}; }
+  };
+  std::shared_ptr<Satellite> AddSatellite(const std::function<std::int64_t()>& adder,
+                                          const SatelliteWindow& window,
                                           const SatelliteOptions& options,
                                           const DateTime& epoch, int index, int n);
   void ApplySatellitePhysicalProperties(Satellite* satellite,
                                         const SatelliteOptions& options) const;
+  // groundStation: порядок визуальных опций _GROUND_STATION_VISUAL_OPTIONS.
+  void ApplyGroundStationVisuals(GroundStation* ground_station,
+                                 const GroundStationOptions& options) const;
+  // _walker_constellation: общая часть walkerDelta/walkerStar.
+  std::vector<std::shared_ptr<Satellite>> WalkerConstellation(double r, double i, int T,
+                                                              int P, double F,
+                                                              double raan_spread,
+                                                              double raan,
+                                                              double argument_of_latitude);
+  void ApplyPlatformVisuals(Platform* platform, int index, int n,
+                            const PlatformOptions& options, const std::string& name);
   std::shared_ptr<Platform> AddPlatform(std::shared_ptr<Trajectory> trajectory,
                                         const PlatformOptions& options,
                                         const DateTime& epoch, int index, int n,
@@ -402,11 +553,15 @@ std::vector<TleFields> ReadTleFile(const std::string& file);
 std::vector<OmmRecord> ReadOmmFile(const std::string& file);
 
 // GPS-альманах (.sem/.txt): строки записей (CausalNavigation.semread).
+// field_values — 14 полей записи в порядке _SSC_SEM_ALMANAC_FIELDS
+// (PRNNumber, SVN, AverageURANumber, ...); almanac — поля, переданные
+// пропагатору GPS (_gps_almanac_from_sem + _SSC_ALMANAC_ZERO_FIELDS).
 struct SemAlmanacRecord {
   DateTime time;
   int gps_week_number = 0;
   double gps_time_of_applicability = 0.0;
   GpsAlmanac almanac;
+  std::vector<double> field_values;
 };
 std::vector<SemAlmanacRecord> ReadSemAlmanac(const std::string& file);
 

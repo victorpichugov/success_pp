@@ -3,6 +3,7 @@
 #include <vector>
 #include <algorithm>
 #include <string>
+#include <iomanip>
 
 int linear_search(std::vector<int> &data, int target) {
     auto it = std::find(data.begin(), data.end(), target); // это итератор, а не индекс
@@ -152,20 +153,26 @@ std::string binary_search(std::vector<std::string> &data, std::string target) {
     return result;
 }
 
+double sqrt_binary(size_t n) {
+    double low = 0, high = n;
+    while (high - low >= 1e-4) {
+        double mid = (high - low) / 2 + low;
+        if (mid * mid < n) {
+            low = mid;
+        } else if (mid * mid > n)
+        {
+            high = mid;
+        }
+    }
+
+    return low;
+}
+
+
+
 int main() {
     size_t n;
     std::cin >> n;
-    std::vector<int> arr(n);
-    for (int &x : arr)
-		std::cin >> x;
-    int number_queries;
-    std::cin >> number_queries;
-    for (int i = 0; i < number_queries; ++i) {
-        int t;
-        std::cin >> t;
-        std::cout << right_binary_search_1(arr, t) << std::endl;
-    }
-
-
+    std::cout << std::fixed << std::setprecision(3) << sqrt_binary(n);
     return 0;
 }

@@ -1,0 +1,5 @@
+if(EXISTS "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests[1]_tests.cmake")
+  include("/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests[1]_tests.cmake")
+else()
+  add_test(scenario_tests_NOT_BUILT scenario_tests_NOT_BUILT)
+endif()

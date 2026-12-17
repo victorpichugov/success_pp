@@ -17,7 +17,11 @@ namespace scenario {
 inline constexpr double kEquatorialRadius = 6378137.0;
 inline constexpr double kEarthEquatorialRadius = kEquatorialRadius;
 inline constexpr double kEarthEccentricitySim = 0.0818191908426;
+inline constexpr double kEarthPolarRadius =
+    kEarthEquatorialRadius * std::sqrt(1.0 - kEarthEccentricitySim * kEarthEccentricitySim);
 inline constexpr double kEarthRa2 = kEarthEquatorialRadius * kEarthEquatorialRadius;
+inline constexpr double kEarthRb2 = kEarthPolarRadius * kEarthPolarRadius;
+inline constexpr double kEarthRa4 = kEarthRa2 * kEarthRa2;
 
 // transform.jl: константы, используемые geographic2itrf / itrf2geographic
 inline constexpr double kEarthEquatorialRadiusTransform = 6378137.0;

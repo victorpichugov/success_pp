@@ -279,6 +279,33 @@ int Simulator::FindGimbalIndex(std::int64_t id) const {
   return -1;
 }
 
+int Simulator::FindConicalSensorIndex(std::int64_t id) const {
+  for (std::size_t i = 0; i < conical_sensors.size(); ++i) {
+    if (conical_sensors[i]->id() == id) {
+      return static_cast<int>(i);
+    }
+  }
+  return -1;
+}
+
+int Simulator::FindTransmitterIndex(std::int64_t id) const {
+  for (std::size_t i = 0; i < transmitters.size(); ++i) {
+    if (transmitters[i]->id() == id) {
+      return static_cast<int>(i);
+    }
+  }
+  return -1;
+}
+
+int Simulator::FindReceiverIndex(std::int64_t id) const {
+  for (std::size_t i = 0; i < receivers.size(); ++i) {
+    if (receivers[i]->id() == id) {
+      return static_cast<int>(i);
+    }
+  }
+  return -1;
+}
+
 std::int64_t Simulator::AddConicalSensor(const Vec3& mounting_location,
                                          const Vec3& mounting_angles,
                                          double max_view_angle,
@@ -322,7 +349,8 @@ std::int64_t Simulator::AddTransmitter(const Vec3& mounting_location,
                                        std::int64_t parent_sim_id, int parent_type,
                                        double frequency, double bit_rate, double power,
                                        double system_loss, int antenna_type,
-                                       int antenna_pattern_resolution) {
+                                       int antenna_pattern_resolution,
+                                       const std::optional<Table>& antenna) {
   const ParentLinks links = ResolveParentLink(parent_sim_id, parent_type);
   const std::int64_t id = AddSimObjectID();
   Transmitter::Options options;
@@ -332,10 +360,15 @@ std::int64_t Simulator::AddTransmitter(const Vec3& mounting_location,
   options.power = power;
   options.system_loss = system_loss;
   options.antenna_type = antenna_type;
+  options.antenna = antenna;
   std::shared_ptr<Transmitter> transmitter = std::make_shared<Transmitter>(options);
 
-  // _apply_antenna_defaults!
+  // _apply_antenna_defaults!: AntennaType = 2 (ФАР) — вес по умолчанию из
+  // antenna.Taper, разрешение паттерна 1; AntennaType = 1 — переданное.
   if (antenna_type == 2) {
+    if (antenna.has_value() && antenna->HasColumn("Taper") && antenna->nrow() > 0) {
+      transmitter->antenna_block().phased_array_weights_default = antenna->Column("Taper")[0];
+    }
     transmitter->antenna_block().antenna_pattern_resolution = 1;
   } else if (antenna_type == 1) {
     transmitter->antenna_block().antenna_pattern_resolution = antenna_pattern_resolution;
@@ -356,7 +389,8 @@ std::int64_t Simulator::AddReceiver(const Vec3& mounting_location,
                                     double required_eb_no,
                                     double gain_to_noise_temperature_ratio,
                                     double system_loss, double pre_receiver_loss,
-                                    int antenna_type, int antenna_pattern_resolution) {
+                                    int antenna_type, int antenna_pattern_resolution,
+                                    const std::optional<Table>& antenna) {
   const ParentLinks links = ResolveParentLink(parent_sim_id, parent_type);
   const std::int64_t id = AddSimObjectID();
   Receiver::Options options;
@@ -366,9 +400,14 @@ std::int64_t Simulator::AddReceiver(const Vec3& mounting_location,
   options.system_loss = system_loss;
   options.pre_receiver_loss = pre_receiver_loss;
   options.antenna_type = antenna_type;
+  options.antenna = antenna;
   std::shared_ptr<Receiver> receiver = std::make_shared<Receiver>(options);
 
+  // _apply_antenna_defaults! (см. AddTransmitter).
   if (antenna_type == 2) {
+    if (antenna.has_value() && antenna->HasColumn("Taper") && antenna->nrow() > 0) {
+      receiver->antenna_block().phased_array_weights_default = antenna->Column("Taper")[0];
+    }
     receiver->antenna_block().antenna_pattern_resolution = 1;
   } else if (antenna_type == 1) {
     receiver->antenna_block().antenna_pattern_resolution = antenna_pattern_resolution;

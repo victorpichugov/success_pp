@@ -78,6 +78,13 @@ class Gimbal {
     return receivers_;
   }
 
+  // mutable-геттеры списков — фабрикам сценария (_attach_asset!).
+  std::vector<std::shared_ptr<ConicalSensor>>* mutable_conical_sensors() {
+    return &conical_sensors_;
+  }
+  std::vector<std::shared_ptr<Transmitter>>* mutable_transmitters() { return &transmitters_; }
+  std::vector<std::shared_ptr<Receiver>>* mutable_receivers() { return &receivers_; }
+
   int pointing_mode() const { return pointing_mode_; }
   void set_pointing_mode(int mode) { pointing_mode_ = mode; }
   std::int64_t pointing_target_id() const { return pointing_target_id_; }

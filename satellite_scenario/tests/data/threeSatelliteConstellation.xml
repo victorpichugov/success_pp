@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ndm xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://sanaregistry.org/r/ndmxml_unqualified/ndmxml-2.0.0-master-2.0.xsd">
+  <omm id="CCSDS_OMM_VERS" version="2.0">
+    <header><CREATION_DATE/><ORIGINATOR/></header>
+    <body>
+      <segment>
+        <metadata>
+          <OBJECT_NAME>Satellite 1</OBJECT_NAME>
+          <OBJECT_ID>-42</OBJECT_ID>
+          <CENTER_NAME>EARTH</CENTER_NAME>
+          <REF_FRAME>TEME</REF_FRAME>
+          <TIME_SYSTEM>UTC</TIME_SYSTEM>
+          <MEAN_ELEMENT_THEORY>SGP4</MEAN_ELEMENT_THEORY>
+        </metadata>
+        <data>
+          <meanElements>
+            <EPOCH>2020-06-02T18:43:12.000548</EPOCH>
+            <MEAN_MOTION>12.60262048</MEAN_MOTION>
+            <ECCENTRICITY>0.001</ECCENTRICITY>
+            <INCLINATION>55.0</INCLINATION>
+            <RA_OF_ASC_NODE>175.0</RA_OF_ASC_NODE>
+            <ARG_OF_PERICENTER>100.0</ARG_OF_PERICENTER>
+            <MEAN_ANOMALY>174.99</MEAN_ANOMALY>
+          </meanElements>
+          <tleParameters>
+            <EPHEMERIS_TYPE>0</EPHEMERIS_TYPE>
+            <CLASSIFICATION_TYPE>U</CLASSIFICATION_TYPE>
+            <NORAD_CAT_ID>20042</NORAD_CAT_ID>
+            <ELEMENT_SET_NO>0</ELEMENT_SET_NO>
+            <REV_AT_EPOCH>485</REV_AT_EPOCH>
+            <BSTAR>0</BSTAR>
+            <MEAN_MOTION_DOT>0</MEAN_MOTION_DOT>
+            <MEAN_MOTION_DDOT>0</MEAN_MOTION_DDOT>
+          </tleParameters>
+        </data>
+      </segment>
+
+      <segment>
+        <metadata>
+          <OBJECT_NAME>Satellite 2</OBJECT_NAME>
+          <OBJECT_ID>-43</OBJECT_ID>
+          <CENTER_NAME>EARTH</CENTER_NAME>
+          <REF_FRAME>TEME</REF_FRAME>
+          <TIME_SYSTEM>UTC</TIME_SYSTEM>
+          <MEAN_ELEMENT_THEORY>SGP4</MEAN_ELEMENT_THEORY>
+        </metadata>
+        <data>
+          <meanElements>
+            <EPOCH>2020-06-02T18:33:23.000287</EPOCH>
+            <MEAN_MOTION>11.69181631</MEAN_MOTION>
+            <ECCENTRICITY>0.001</ECCENTRICITY>
+            <INCLINATION>55.0</INCLINATION>
+            <RA_OF_ASC_NODE>350.0</RA_OF_ASC_NODE>
+            <ARG_OF_PERICENTER>90.0</ARG_OF_PERICENTER>
+            <MEAN_ANOMALY>310.0877</MEAN_ANOMALY>
+          </meanElements>
+          <tleParameters>
+            <EPHEMERIS_TYPE>0</EPHEMERIS_TYPE>
+            <CLASSIFICATION_TYPE>U</CLASSIFICATION_TYPE>
+            <NORAD_CAT_ID>20043</NORAD_CAT_ID>
+            <ELEMENT_SET_NO>0</ELEMENT_SET_NO>
+            <REV_AT_EPOCH>344</REV_AT_EPOCH>
+            <BSTAR>0</BSTAR>
+            <MEAN_MOTION_DOT>0</MEAN_MOTION_DOT>
+            <MEAN_MOTION_DDOT>0</MEAN_MOTION_DDOT>
+          </tleParameters>
+        </data>
+      </segment>
+
+      <segment>
+        <metadata>
+          <OBJECT_NAME>Satellite 3</OBJECT_NAME>
+          <OBJECT_ID>-44</OBJECT_ID>
+          <CENTER_NAME>EARTH</CENTER_NAME>
+          <REF_FRAME>TEME</REF_FRAME>
+          <TIME_SYSTEM>UTC</TIME_SYSTEM>
+          <MEAN_ELEMENT_THEORY>SGP4</MEAN_ELEMENT_THEORY>
+        </metadata>
+        <data>
+          <meanElements>
+            <EPOCH>2020-06-02T18:38:56.000691</EPOCH>
+            <MEAN_MOTION>11.90899831</MEAN_MOTION>
+            <ECCENTRICITY>0.001</ECCENTRICITY>
+            <INCLINATION>55.0</INCLINATION>
+            <RA_OF_ASC_NODE>270.0</RA_OF_ASC_NODE>
+            <ARG_OF_PERICENTER>95.0</ARG_OF_PERICENTER>
+            <MEAN_ANOMALY>119.9007</MEAN_ANOMALY>
+          </meanElements>
+          <tleParameters>
+            <EPHEMERIS_TYPE>0</EPHEMERIS_TYPE>
+            <CLASSIFICATION_TYPE>U</CLASSIFICATION_TYPE>
+            <NORAD_CAT_ID>20044</NORAD_CAT_ID>
+            <ELEMENT_SET_NO>0</ELEMENT_SET_NO>
+            <REV_AT_EPOCH>1829</REV_AT_EPOCH>
+            <BSTAR>0</BSTAR>
+            <MEAN_MOTION_DOT>0</MEAN_MOTION_DOT>
+            <MEAN_MOTION_DDOT>0</MEAN_MOTION_DDOT>
+          </tleParameters>
+        </data>
+      </segment>
+
+    </body>
+  </omm>
+</ndm>

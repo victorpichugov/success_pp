@@ -85,6 +85,16 @@ class GroundStation {
     return receivers_;
   }
 
+  // mutable-геттеры списков — фабрикам сценария (_attach_asset!).
+  std::vector<std::shared_ptr<Access>>* mutable_accesses() { return &accesses_; }
+  std::vector<std::shared_ptr<Eclipse>>* mutable_eclipse() { return &eclipse_; }
+  std::vector<std::shared_ptr<ConicalSensor>>* mutable_conical_sensors() {
+    return &conical_sensors_;
+  }
+  std::vector<std::shared_ptr<Gimbal>>* mutable_gimbals() { return &gimbals_; }
+  std::vector<std::shared_ptr<Transmitter>>* mutable_transmitters() { return &transmitters_; }
+  std::vector<std::shared_ptr<Receiver>>* mutable_receivers() { return &receivers_; }
+
   // Открытые поля
   const CoordinateAxes& coordinate_axes() const { return coordinate_axes_; }
   void set_coordinate_axes(const CoordinateAxes& value) { coordinate_axes_ = value; }
@@ -154,6 +164,7 @@ class GroundStation {
 
  private:
   friend class Simulator;
+  friend class SatelliteScenario;
 
   void set_name(const std::string& name) { name_ = name; }  // setGroundStationName!
   void set_id(std::int64_t id) { id_ = id; }

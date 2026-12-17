@@ -189,9 +189,10 @@ Satellite::Satellite(const Options& options) {
 
   // Порядок и тексты проверок — как в Julia (constructor).
   marker_color_ = CheckColor("MarkerColor", options.marker_color);
-  CheckRange("MarkerSize", options.marker_size, kJuliaEps, 30.0);
+  CheckSatelliteRange("MarkerSize", options.marker_size, kJuliaEps, 30.0,
+                      FormatJuliaNumber(kJuliaEps), "30");
   label_font_color_ = CheckColor("LabelFontColor", options.label_font_color);
-  CheckRange("LabelFontSize", options.label_font_size, 6.0, 30.0);
+  CheckSatelliteRange("LabelFontSize", options.label_font_size, 6.0, 30.0, "6", "30");
   visual_3d_model_ = CheckVisual3DModel(options.visual_3d_model);
   if (!(options.visual_3d_model_scale > 0.0)) {
     throw ScenarioError("`Visual3DModelScale` must be positive");
@@ -287,7 +288,8 @@ void Satellite::set_marker_color(const std::string& color) {
 }
 
 void Satellite::set_marker_size(double value) {
-  CheckRange("MarkerSize", value, kJuliaEps, 30.0);
+  CheckSatelliteRange("MarkerSize", value, kJuliaEps, 30.0, FormatJuliaNumber(kJuliaEps),
+                      "30");
   marker_size_ = value;
 }
 
@@ -300,7 +302,7 @@ void Satellite::set_label_font_color(const std::string& color) {
 }
 
 void Satellite::set_label_font_size(double value) {
-  CheckRange("LabelFontSize", value, 6.0, 30.0);
+  CheckSatelliteRange("LabelFontSize", value, 6.0, 30.0, "6", "30");
   label_font_size_ = value;
 }
 

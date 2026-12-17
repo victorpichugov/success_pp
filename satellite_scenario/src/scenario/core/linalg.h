@@ -96,6 +96,10 @@ inline Vec3 operator*(const Dcm& matrix, const Vec3& v) {
               matrix.at(2, 0) * v.x + matrix.at(2, 1) * v.y + matrix.at(2, 2) * v.z};
 }
 
+inline bool operator==(const Dcm& lhs, const Dcm& rhs) { return lhs.m == rhs.m; }
+
+inline bool operator!=(const Dcm& lhs, const Dcm& rhs) { return !(lhs == rhs); }
+
 inline Dcm operator*(const Dcm& lhs, const Dcm& rhs) {
   Dcm out;
   for (int r = 0; r < 3; ++r) {

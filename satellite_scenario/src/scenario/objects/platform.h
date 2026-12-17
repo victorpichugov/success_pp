@@ -17,6 +17,10 @@
 
 namespace scenario {
 
+// so_platform.jl: списки вложенных активов (ConicalSensors/Gimbals/... —
+// ReadOnly{Vector{...}}); Gimbal объявлен в objects/gimbal.h.
+class Gimbal;
+
 class Platform {
  public:
   struct Options {
@@ -135,6 +139,28 @@ class Platform {
   double visual_3d_model_scale() const { return visual_3d_model_scale_; }
   void set_visual_3d_model_scale(double value);
 
+  // so_platform.jl: ConicalSensors/Gimbals/Transmitters/Receivers/Accesses/
+  // Eclipse (ReadOnly{Vector{...}}); mutable-геттеры — для _attach_asset!.
+  const std::vector<std::shared_ptr<ConicalSensor>>& conical_sensors() const {
+    return conical_sensors_;
+  }
+  const std::vector<std::shared_ptr<Gimbal>>& gimbals() const { return gimbals_; }
+  const std::vector<std::shared_ptr<Transmitter>>& transmitters() const {
+    return transmitters_;
+  }
+  const std::vector<std::shared_ptr<Receiver>>& receivers() const { return receivers_; }
+  const std::vector<std::shared_ptr<Access>>& accesses() const { return accesses_; }
+  const std::vector<std::shared_ptr<Eclipse>>& eclipse() const { return eclipse_; }
+
+  std::vector<std::shared_ptr<ConicalSensor>>* mutable_conical_sensors() {
+    return &conical_sensors_;
+  }
+  std::vector<std::shared_ptr<Gimbal>>* mutable_gimbals() { return &gimbals_; }
+  std::vector<std::shared_ptr<Transmitter>>* mutable_transmitters() { return &transmitters_; }
+  std::vector<std::shared_ptr<Receiver>>* mutable_receivers() { return &receivers_; }
+  std::vector<std::shared_ptr<Access>>* mutable_accesses() { return &accesses_; }
+  std::vector<std::shared_ptr<Eclipse>>* mutable_eclipse() { return &eclipse_; }
+
   const std::string& custom_attitude_default() const {
     return custom_attitude_default_;
   }
@@ -191,6 +217,13 @@ class Platform {
   double label_font_size_ = 15.0;
   std::string visual_3d_model_;
   double visual_3d_model_scale_ = 1.0;
+
+  std::vector<std::shared_ptr<ConicalSensor>> conical_sensors_;
+  std::vector<std::shared_ptr<Gimbal>> gimbals_;
+  std::vector<std::shared_ptr<Transmitter>> transmitters_;
+  std::vector<std::shared_ptr<Receiver>> receivers_;
+  std::vector<std::shared_ptr<Access>> accesses_;
+  std::vector<std::shared_ptr<Eclipse>> eclipse_;
 };
 
 }  // namespace scenario

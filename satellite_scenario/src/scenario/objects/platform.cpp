@@ -15,19 +15,6 @@
 #include "scenario/objects/visual_model.h"
 
 namespace scenario {
-namespace {
-
-// so_satellite.jl: _satellite_range; границы печатаются литералами вызова
-// (eps() -> "2.220446049250313e-16", 30 -> "30").
-void CheckSatelliteRange(const std::string& name, double value, double low, double high,
-                         const std::string& low_text, const std::string& high_text) {
-  if (!(std::isfinite(value) && low <= value && value <= high)) {
-    throw ScenarioError("`" + name + "` = " + FormatJuliaNumber(value) + " must be in [" +
-                        low_text + ", " + high_text + "].");
-  }
-}
-
-}  // namespace
 
 Platform::Platform(const Options& options)
     : id_(options.id),

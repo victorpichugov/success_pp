@@ -21,6 +21,10 @@
 
 namespace scenario {
 
+// so_gimbal.jl: тип объявлен в objects/gimbal.h; здесь нужен только как
+// элемент списка Gimbals (so_satellite.jl).
+class Gimbal;
+
 // so_satellite.jl: struct AttitudeTable (таблица кастомной ориентации).
 class AttitudeTable {
  public:
@@ -223,6 +227,30 @@ class Satellite {
   double visual_3d_model_scale() const { return visual_3d_model_scale_; }
   void set_visual_3d_model_scale(double value);
 
+  // so_satellite.jl: списки вложенных активов родителя
+  // (ConicalSensors/Gimbals/Transmitters/Receivers/Accesses/Eclipse,
+  // ReadOnly{Vector{...}}); mutable-геттеры нужны фабрикам сценария
+  // (_attach_asset!, p-code PrimaryAssetWrapper.addToParent).
+  const std::vector<std::shared_ptr<ConicalSensor>>& conical_sensors() const {
+    return conical_sensors_;
+  }
+  const std::vector<std::shared_ptr<Gimbal>>& gimbals() const { return gimbals_; }
+  const std::vector<std::shared_ptr<Transmitter>>& transmitters() const {
+    return transmitters_;
+  }
+  const std::vector<std::shared_ptr<Receiver>>& receivers() const { return receivers_; }
+  const std::vector<std::shared_ptr<Access>>& accesses() const { return accesses_; }
+  const std::vector<std::shared_ptr<Eclipse>>& eclipse() const { return eclipse_; }
+
+  std::vector<std::shared_ptr<ConicalSensor>>* mutable_conical_sensors() {
+    return &conical_sensors_;
+  }
+  std::vector<std::shared_ptr<Gimbal>>* mutable_gimbals() { return &gimbals_; }
+  std::vector<std::shared_ptr<Transmitter>>* mutable_transmitters() { return &transmitters_; }
+  std::vector<std::shared_ptr<Receiver>>* mutable_receivers() { return &receivers_; }
+  std::vector<std::shared_ptr<Access>>* mutable_accesses() { return &accesses_; }
+  std::vector<std::shared_ptr<Eclipse>>* mutable_eclipse() { return &eclipse_; }
+
   // so_satellite.jl: pointAt
   void PointAtObject(std::int64_t target_id, int target_type);
   void PointAtCoordinates(const std::vector<double>& lat_lon_alt);
@@ -287,6 +315,13 @@ class Satellite {
   double label_font_size_ = 15.0;
   std::string visual_3d_model_;
   double visual_3d_model_scale_ = 1.0;
+
+  std::vector<std::shared_ptr<ConicalSensor>> conical_sensors_;
+  std::vector<std::shared_ptr<Gimbal>> gimbals_;
+  std::vector<std::shared_ptr<Transmitter>> transmitters_;
+  std::vector<std::shared_ptr<Receiver>> receivers_;
+  std::vector<std::shared_ptr<Access>> accesses_;
+  std::vector<std::shared_ptr<Eclipse>> eclipse_;
 };
 
 // _pointing_target_mode (so_satellite.jl): Satellite -> 1, GroundStation -> 2,

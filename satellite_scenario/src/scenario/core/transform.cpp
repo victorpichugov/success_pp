@@ -48,7 +48,7 @@ double CipSeries(const std::vector<CipRow>& rows,
 double ThetaGMST(double jd_ut1) {
   const double t_ut1 = (jd_ut1 - 2451545.0) / 36525.0;
   return Deg2Rad(Mod(
-      (67310.54841 + (876600 * 3600 + 8640184.812866) * t_ut1 +
+      (67310.54841 + (876600.0 * 3600.0 + 8640184.812866) * t_ut1 +
        0.093104 * t_ut1 * t_ut1 - 6.2e-6 * t_ut1 * t_ut1 * t_ut1) /
           240.0,
       360.0));
@@ -130,15 +130,17 @@ RotationTriple ItrfToGCRFTransformScalar(double jd_ut1, double leap_seconds,
   y += -6951.0 - 25896.0 * t - 22407274.7 * t2 + 1900.59 * t3 + 1112.526 * t4 + 0.1358 * t5;
   s += 94.0 + 3808.65 * t - 122.68 * t2 - 72574.11 * t3 + 27.98 * t4 + 15.62 * t5;
 
-  x = Mod(Deg2Rad(x * 1e-6 / 3600.0), 360.0);
+  // Julia: X = deg2rad(mod(X * 1e-6 / 3600, 360)); mod берётся по градусам,
+  // затем перевод в радианы (порядок важен для отрицательных X/Y/s).
+  x = Deg2Rad(Mod(x * 1e-6 / 3600.0, 360.0));
   if (x > kPi) {
     x -= 2 * kPi;
   }
-  y = Mod(Deg2Rad(y * 1e-6 / 3600.0), 360.0);
+  y = Deg2Rad(Mod(y * 1e-6 / 3600.0, 360.0));
   if (y > kPi) {
     y -= 2 * kPi;
   }
-  s = Mod(Deg2Rad(s * 1e-6 / 3600.0), 360.0);
+  s = Deg2Rad(Mod(s * 1e-6 / 3600.0, 360.0));
   s -= x * y / 2.0;
   if (s > kPi) {
     s -= 2 * kPi;
@@ -148,7 +150,7 @@ RotationTriple ItrfToGCRFTransformScalar(double jd_ut1, double leap_seconds,
       Mod(2 * kPi * (Mod(jd_ut1, 1.0) + 0.7790572732640 +
                      0.00273781191135448 * (jd_ut1 - 2451545.0)),
           2 * kPi);
-  const double s_dash = Mod(Deg2Rad(-0.000047 * t / 3600.0), 360.0);
+  const double s_dash = Deg2Rad(Mod(-0.000047 * t / 3600.0, 360.0));
 
   const double d = std::atan(std::sqrt((x * x + y * y) / (1.0 - x * x - y * y)));
   const double a = 1.0 / (1.0 + std::cos(d));
