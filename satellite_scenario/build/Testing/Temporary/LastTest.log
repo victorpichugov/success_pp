@@ -1,0 +1,2595 @@
+Start testing: Dec 23 16:34 MSK
+----------------------------------------------------------
+1/96 Testing: CoreTime.ConstructionAndFields
+1/96 Test: CoreTime.ConstructionAndFields
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=CoreTime.ConstructionAndFields" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"CoreTime.ConstructionAndFields" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CoreTime.ConstructionAndFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoreTime
+[ RUN      ] CoreTime.ConstructionAndFields
+[       OK ] CoreTime.ConstructionAndFields (0 ms)
+[----------] 1 test from CoreTime (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CoreTime.ConstructionAndFields" end time: Dec 23 16:34 MSK
+"CoreTime.ConstructionAndFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/96 Testing: CoreTime.ComparisonsAndDeltas
+2/96 Test: CoreTime.ComparisonsAndDeltas
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=CoreTime.ComparisonsAndDeltas" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"CoreTime.ComparisonsAndDeltas" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CoreTime.ComparisonsAndDeltas
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoreTime
+[ RUN      ] CoreTime.ComparisonsAndDeltas
+[       OK ] CoreTime.ComparisonsAndDeltas (0 ms)
+[----------] 1 test from CoreTime (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CoreTime.ComparisonsAndDeltas" end time: Dec 23 16:34 MSK
+"CoreTime.ComparisonsAndDeltas" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/96 Testing: CoreTime.JulianDate
+3/96 Test: CoreTime.JulianDate
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=CoreTime.JulianDate" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"CoreTime.JulianDate" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CoreTime.JulianDate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoreTime
+[ RUN      ] CoreTime.JulianDate
+[       OK ] CoreTime.JulianDate (0 ms)
+[----------] 1 test from CoreTime (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CoreTime.JulianDate" end time: Dec 23 16:34 MSK
+"CoreTime.JulianDate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/96 Testing: FormatJuliaNumber.PositionsAndExponentials
+4/96 Test: FormatJuliaNumber.PositionsAndExponentials
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=FormatJuliaNumber.PositionsAndExponentials" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"FormatJuliaNumber.PositionsAndExponentials" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FormatJuliaNumber.PositionsAndExponentials
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FormatJuliaNumber
+[ RUN      ] FormatJuliaNumber.PositionsAndExponentials
+[       OK ] FormatJuliaNumber.PositionsAndExponentials (0 ms)
+[----------] 1 test from FormatJuliaNumber (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FormatJuliaNumber.PositionsAndExponentials" end time: Dec 23 16:34 MSK
+"FormatJuliaNumber.PositionsAndExponentials" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/96 Testing: Validation.PositiveAndNonNegative
+5/96 Test: Validation.PositiveAndNonNegative
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Validation.PositiveAndNonNegative" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Validation.PositiveAndNonNegative" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Validation.PositiveAndNonNegative
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Validation
+[ RUN      ] Validation.PositiveAndNonNegative
+[       OK ] Validation.PositiveAndNonNegative (0 ms)
+[----------] 1 test from Validation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Validation.PositiveAndNonNegative" end time: Dec 23 16:34 MSK
+"Validation.PositiveAndNonNegative" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/96 Testing: Validation.SatelliteRangeAndBetween
+6/96 Test: Validation.SatelliteRangeAndBetween
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Validation.SatelliteRangeAndBetween" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Validation.SatelliteRangeAndBetween" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Validation.SatelliteRangeAndBetween
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Validation
+[ RUN      ] Validation.SatelliteRangeAndBetween
+[       OK ] Validation.SatelliteRangeAndBetween (0 ms)
+[----------] 1 test from Validation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Validation.SatelliteRangeAndBetween" end time: Dec 23 16:34 MSK
+"Validation.SatelliteRangeAndBetween" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/96 Testing: Validation.VectorsFiniteIncreasing
+7/96 Test: Validation.VectorsFiniteIncreasing
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Validation.VectorsFiniteIncreasing" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Validation.VectorsFiniteIncreasing" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Validation.VectorsFiniteIncreasing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Validation
+[ RUN      ] Validation.VectorsFiniteIncreasing
+[       OK ] Validation.VectorsFiniteIncreasing (0 ms)
+[----------] 1 test from Validation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Validation.VectorsFiniteIncreasing" end time: Dec 23 16:34 MSK
+"Validation.VectorsFiniteIncreasing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/96 Testing: Color.NamesAndHex
+8/96 Test: Color.NamesAndHex
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Color.NamesAndHex" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Color.NamesAndHex" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Color.NamesAndHex
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Color
+[ RUN      ] Color.NamesAndHex
+[       OK ] Color.NamesAndHex (0 ms)
+[----------] 1 test from Color (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Color.NamesAndHex" end time: Dec 23 16:34 MSK
+"Color.NamesAndHex" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/96 Testing: Color.InvalidValues
+9/96 Test: Color.InvalidValues
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Color.InvalidValues" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Color.InvalidValues" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Color.InvalidValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Color
+[ RUN      ] Color.InvalidValues
+[       OK ] Color.InvalidValues (0 ms)
+[----------] 1 test from Color (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Color.InvalidValues" end time: Dec 23 16:34 MSK
+"Color.InvalidValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/96 Testing: Tables.Columns
+10/96 Test: Tables.Columns
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Tables.Columns" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Tables.Columns" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Tables.Columns
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tables
+[ RUN      ] Tables.Columns
+[       OK ] Tables.Columns (0 ms)
+[----------] 1 test from Tables (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tables.Columns" end time: Dec 23 16:34 MSK
+"Tables.Columns" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/96 Testing: Tables.AsCoordTables
+11/96 Test: Tables.AsCoordTables
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Tables.AsCoordTables" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Tables.AsCoordTables" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Tables.AsCoordTables
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tables
+[ RUN      ] Tables.AsCoordTables
+[       OK ] Tables.AsCoordTables (0 ms)
+[----------] 1 test from Tables (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tables.AsCoordTables" end time: Dec 23 16:34 MSK
+"Tables.AsCoordTables" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/96 Testing: Geodesy.GeographicToITRF
+12/96 Test: Geodesy.GeographicToITRF
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Geodesy.GeographicToITRF" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Geodesy.GeographicToITRF" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Geodesy.GeographicToITRF
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Geodesy
+[ RUN      ] Geodesy.GeographicToITRF
+[       OK ] Geodesy.GeographicToITRF (0 ms)
+[----------] 1 test from Geodesy (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Geodesy.GeographicToITRF" end time: Dec 23 16:34 MSK
+"Geodesy.GeographicToITRF" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/96 Testing: Geodesy.NedTransformAndWrap
+13/96 Test: Geodesy.NedTransformAndWrap
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Geodesy.NedTransformAndWrap" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Geodesy.NedTransformAndWrap" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Geodesy.NedTransformAndWrap
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Geodesy
+[ RUN      ] Geodesy.NedTransformAndWrap
+[       OK ] Geodesy.NedTransformAndWrap (0 ms)
+[----------] 1 test from Geodesy (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Geodesy.NedTransformAndWrap" end time: Dec 23 16:34 MSK
+"Geodesy.NedTransformAndWrap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/96 Testing: Transform.EmptyTablesAnalyticPn
+14/96 Test: Transform.EmptyTablesAnalyticPn
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Transform.EmptyTablesAnalyticPn" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Transform.EmptyTablesAnalyticPn" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Transform.EmptyTablesAnalyticPn
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transform
+[ RUN      ] Transform.EmptyTablesAnalyticPn
+[       OK ] Transform.EmptyTablesAnalyticPn (0 ms)
+[----------] 1 test from Transform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transform.EmptyTablesAnalyticPn" end time: Dec 23 16:34 MSK
+"Transform.EmptyTablesAnalyticPn" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/96 Testing: Transform.HistoryMatchesScalar
+15/96 Test: Transform.HistoryMatchesScalar
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Transform.HistoryMatchesScalar" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Transform.HistoryMatchesScalar" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Transform.HistoryMatchesScalar
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transform
+[ RUN      ] Transform.HistoryMatchesScalar
+[       OK ] Transform.HistoryMatchesScalar (0 ms)
+[----------] 1 test from Transform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transform.HistoryMatchesScalar" end time: Dec 23 16:34 MSK
+"Transform.HistoryMatchesScalar" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/96 Testing: Transform.TemeToITRFAndRoundTrip
+16/96 Test: Transform.TemeToITRFAndRoundTrip
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Transform.TemeToITRFAndRoundTrip" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Transform.TemeToITRFAndRoundTrip" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Transform.TemeToITRFAndRoundTrip
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transform
+[ RUN      ] Transform.TemeToITRFAndRoundTrip
+[       OK ] Transform.TemeToITRFAndRoundTrip (0 ms)
+[----------] 1 test from Transform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transform.TemeToITRFAndRoundTrip" end time: Dec 23 16:34 MSK
+"Transform.TemeToITRFAndRoundTrip" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/96 Testing: Propagators.TwoBodyKeplerianFields
+17/96 Test: Propagators.TwoBodyKeplerianFields
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TwoBodyKeplerianFields" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TwoBodyKeplerianFields" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TwoBodyKeplerianFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TwoBodyKeplerianFields
+[       OK ] Propagators.TwoBodyKeplerianFields (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TwoBodyKeplerianFields" end time: Dec 23 16:34 MSK
+"Propagators.TwoBodyKeplerianFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/96 Testing: Propagators.TwoBodyKeplerianStepAndGolden
+18/96 Test: Propagators.TwoBodyKeplerianStepAndGolden
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TwoBodyKeplerianStepAndGolden" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TwoBodyKeplerianStepAndGolden" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TwoBodyKeplerianStepAndGolden
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TwoBodyKeplerianStepAndGolden
+[       OK ] Propagators.TwoBodyKeplerianStepAndGolden (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TwoBodyKeplerianStepAndGolden" end time: Dec 23 16:34 MSK
+"Propagators.TwoBodyKeplerianStepAndGolden" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/96 Testing: Propagators.TwoBodyKeplerianPeriodic
+19/96 Test: Propagators.TwoBodyKeplerianPeriodic
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TwoBodyKeplerianPeriodic" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TwoBodyKeplerianPeriodic" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TwoBodyKeplerianPeriodic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TwoBodyKeplerianPeriodic
+[       OK ] Propagators.TwoBodyKeplerianPeriodic (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TwoBodyKeplerianPeriodic" end time: Dec 23 16:34 MSK
+"Propagators.TwoBodyKeplerianPeriodic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/96 Testing: Propagators.GpsAlmanacCoefficients
+20/96 Test: Propagators.GpsAlmanacCoefficients
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.GpsAlmanacCoefficients" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.GpsAlmanacCoefficients" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.GpsAlmanacCoefficients
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.GpsAlmanacCoefficients
+[       OK ] Propagators.GpsAlmanacCoefficients (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.GpsAlmanacCoefficients" end time: Dec 23 16:34 MSK
+"Propagators.GpsAlmanacCoefficients" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/96 Testing: Propagators.GpsAlmanacScenario
+21/96 Test: Propagators.GpsAlmanacScenario
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.GpsAlmanacScenario" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.GpsAlmanacScenario" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.GpsAlmanacScenario
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.GpsAlmanacScenario
+[       OK ] Propagators.GpsAlmanacScenario (1 ms)
+[----------] 1 test from Propagators (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.GpsAlmanacScenario" end time: Dec 23 16:34 MSK
+"Propagators.GpsAlmanacScenario" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/96 Testing: Propagators.GpsWeekTow
+22/96 Test: Propagators.GpsWeekTow
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.GpsWeekTow" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.GpsWeekTow" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.GpsWeekTow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.GpsWeekTow
+[       OK ] Propagators.GpsWeekTow (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.GpsWeekTow" end time: Dec 23 16:34 MSK
+"Propagators.GpsWeekTow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/96 Testing: Propagators.EphemerisScenario
+23/96 Test: Propagators.EphemerisScenario
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.EphemerisScenario" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.EphemerisScenario" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.EphemerisScenario
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.EphemerisScenario
+[       OK ] Propagators.EphemerisScenario (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.EphemerisScenario" end time: Dec 23 16:34 MSK
+"Propagators.EphemerisScenario" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/96 Testing: Propagators.MakimaReproducesLinear
+24/96 Test: Propagators.MakimaReproducesLinear
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.MakimaReproducesLinear" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.MakimaReproducesLinear" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.MakimaReproducesLinear
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.MakimaReproducesLinear
+[       OK ] Propagators.MakimaReproducesLinear (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.MakimaReproducesLinear" end time: Dec 23 16:34 MSK
+"Propagators.MakimaReproducesLinear" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/96 Testing: Propagators.TrajectoryStepAndSlerp
+25/96 Test: Propagators.TrajectoryStepAndSlerp
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TrajectoryStepAndSlerp" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TrajectoryStepAndSlerp" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TrajectoryStepAndSlerp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TrajectoryStepAndSlerp
+[       OK ] Propagators.TrajectoryStepAndSlerp (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TrajectoryStepAndSlerp" end time: Dec 23 16:34 MSK
+"Propagators.TrajectoryStepAndSlerp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/96 Testing: Propagators.TrajectorySortTable
+26/96 Test: Propagators.TrajectorySortTable
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TrajectorySortTable" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TrajectorySortTable" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TrajectorySortTable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TrajectorySortTable
+[       OK ] Propagators.TrajectorySortTable (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TrajectorySortTable" end time: Dec 23 16:34 MSK
+"Propagators.TrajectorySortTable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/96 Testing: Propagators.TleFieldsFromFixture
+27/96 Test: Propagators.TleFieldsFromFixture
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TleFieldsFromFixture" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TleFieldsFromFixture" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TleFieldsFromFixture
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TleFieldsFromFixture
+[       OK ] Propagators.TleFieldsFromFixture (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TleFieldsFromFixture" end time: Dec 23 16:34 MSK
+"Propagators.TleFieldsFromFixture" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/96 Testing: Propagators.Sgp4ScenarioGolden
+28/96 Test: Propagators.Sgp4ScenarioGolden
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.Sgp4ScenarioGolden" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.Sgp4ScenarioGolden" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.Sgp4ScenarioGolden
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.Sgp4ScenarioGolden
+[       OK ] Propagators.Sgp4ScenarioGolden (2 ms)
+[----------] 1 test from Propagators (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.Sgp4ScenarioGolden" end time: Dec 23 16:34 MSK
+"Propagators.Sgp4ScenarioGolden" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/96 Testing: Propagators.Sdp4AndOmmGolden
+29/96 Test: Propagators.Sdp4AndOmmGolden
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.Sdp4AndOmmGolden" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.Sdp4AndOmmGolden" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.Sdp4AndOmmGolden
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.Sdp4AndOmmGolden
+[       OK ] Propagators.Sdp4AndOmmGolden (5 ms)
+[----------] 1 test from Propagators (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.Sdp4AndOmmGolden" end time: Dec 23 16:34 MSK
+"Propagators.Sdp4AndOmmGolden" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/96 Testing: Propagators.TleFileFactory
+30/96 Test: Propagators.TleFileFactory
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TleFileFactory" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TleFileFactory" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TleFileFactory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TleFileFactory
+[       OK ] Propagators.TleFileFactory (7 ms)
+[----------] 1 test from Propagators (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TleFileFactory" end time: Dec 23 16:34 MSK
+"Propagators.TleFileFactory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/96 Testing: Propagators.TleDefaultTimesAndDeepSpace
+31/96 Test: Propagators.TleDefaultTimesAndDeepSpace
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TleDefaultTimesAndDeepSpace" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TleDefaultTimesAndDeepSpace" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TleDefaultTimesAndDeepSpace
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TleDefaultTimesAndDeepSpace
+[       OK ] Propagators.TleDefaultTimesAndDeepSpace (2 ms)
+[----------] 1 test from Propagators (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TleDefaultTimesAndDeepSpace" end time: Dec 23 16:34 MSK
+"Propagators.TleDefaultTimesAndDeepSpace" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/96 Testing: Propagators.OmmFileErrors
+32/96 Test: Propagators.OmmFileErrors
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.OmmFileErrors" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.OmmFileErrors" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.OmmFileErrors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.OmmFileErrors
+[       OK ] Propagators.OmmFileErrors (0 ms)
+[----------] 1 test from Propagators (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.OmmFileErrors" end time: Dec 23 16:34 MSK
+"Propagators.OmmFileErrors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/96 Testing: Propagators.TleBatchEqualsAdvance
+33/96 Test: Propagators.TleBatchEqualsAdvance
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.TleBatchEqualsAdvance" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.TleBatchEqualsAdvance" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.TleBatchEqualsAdvance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.TleBatchEqualsAdvance
+[       OK ] Propagators.TleBatchEqualsAdvance (1 ms)
+[----------] 1 test from Propagators (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.TleBatchEqualsAdvance" end time: Dec 23 16:34 MSK
+"Propagators.TleBatchEqualsAdvance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/96 Testing: Propagators.NumericalPropagatorBatchEqualsAdvance
+34/96 Test: Propagators.NumericalPropagatorBatchEqualsAdvance
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Propagators.NumericalPropagatorBatchEqualsAdvance" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Propagators.NumericalPropagatorBatchEqualsAdvance" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Propagators.NumericalPropagatorBatchEqualsAdvance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Propagators
+[ RUN      ] Propagators.NumericalPropagatorBatchEqualsAdvance
+[       OK ] Propagators.NumericalPropagatorBatchEqualsAdvance (3 ms)
+[----------] 1 test from Propagators (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Propagators.NumericalPropagatorBatchEqualsAdvance" end time: Dec 23 16:34 MSK
+"Propagators.NumericalPropagatorBatchEqualsAdvance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/96 Testing: Objects.SatelliteDefaults
+35/96 Test: Objects.SatelliteDefaults
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.SatelliteDefaults" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.SatelliteDefaults" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.SatelliteDefaults
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.SatelliteDefaults
+[       OK ] Objects.SatelliteDefaults (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.SatelliteDefaults" end time: Dec 23 16:34 MSK
+"Objects.SatelliteDefaults" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/96 Testing: Objects.SatelliteSetPhysicalProperties
+36/96 Test: Objects.SatelliteSetPhysicalProperties
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.SatelliteSetPhysicalProperties" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.SatelliteSetPhysicalProperties" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.SatelliteSetPhysicalProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.SatelliteSetPhysicalProperties
+[       OK ] Objects.SatelliteSetPhysicalProperties (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.SatelliteSetPhysicalProperties" end time: Dec 23 16:34 MSK
+"Objects.SatelliteSetPhysicalProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/96 Testing: Objects.GroundStationDefaultsAndFields
+37/96 Test: Objects.GroundStationDefaultsAndFields
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.GroundStationDefaultsAndFields" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.GroundStationDefaultsAndFields" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.GroundStationDefaultsAndFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.GroundStationDefaultsAndFields
+[       OK ] Objects.GroundStationDefaultsAndFields (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.GroundStationDefaultsAndFields" end time: Dec 23 16:34 MSK
+"Objects.GroundStationDefaultsAndFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/96 Testing: Objects.GimbalDefaultsAndFields
+38/96 Test: Objects.GimbalDefaultsAndFields
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.GimbalDefaultsAndFields" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.GimbalDefaultsAndFields" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.GimbalDefaultsAndFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.GimbalDefaultsAndFields
+[       OK ] Objects.GimbalDefaultsAndFields (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.GimbalDefaultsAndFields" end time: Dec 23 16:34 MSK
+"Objects.GimbalDefaultsAndFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/96 Testing: Objects.PlatformFromTrajectory
+39/96 Test: Objects.PlatformFromTrajectory
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.PlatformFromTrajectory" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.PlatformFromTrajectory" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.PlatformFromTrajectory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.PlatformFromTrajectory
+[       OK ] Objects.PlatformFromTrajectory (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.PlatformFromTrajectory" end time: Dec 23 16:34 MSK
+"Objects.PlatformFromTrajectory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/96 Testing: Objects.StatesInertialEcefGeographic
+40/96 Test: Objects.StatesInertialEcefGeographic
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.StatesInertialEcefGeographic" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.StatesInertialEcefGeographic" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.StatesInertialEcefGeographic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.StatesInertialEcefGeographic
+[       OK ] Objects.StatesInertialEcefGeographic (1 ms)
+[----------] 1 test from Objects (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.StatesInertialEcefGeographic" end time: Dec 23 16:34 MSK
+"Objects.StatesInertialEcefGeographic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/96 Testing: Objects.StatesBadFrameAndId
+41/96 Test: Objects.StatesBadFrameAndId
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.StatesBadFrameAndId" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.StatesBadFrameAndId" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.StatesBadFrameAndId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.StatesBadFrameAndId
+[       OK ] Objects.StatesBadFrameAndId (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.StatesBadFrameAndId" end time: Dec 23 16:34 MSK
+"Objects.StatesBadFrameAndId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/96 Testing: Objects.StatesAtTime
+42/96 Test: Objects.StatesAtTime
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.StatesAtTime" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.StatesAtTime" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.StatesAtTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.StatesAtTime
+[       OK ] Objects.StatesAtTime (1 ms)
+[----------] 1 test from Objects (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.StatesAtTime" end time: Dec 23 16:34 MSK
+"Objects.StatesAtTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/96 Testing: Objects.StatesVectorForm
+43/96 Test: Objects.StatesVectorForm
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.StatesVectorForm" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.StatesVectorForm" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.StatesVectorForm
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.StatesVectorForm
+[       OK ] Objects.StatesVectorForm (1 ms)
+[----------] 1 test from Objects (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.StatesVectorForm" end time: Dec 23 16:34 MSK
+"Objects.StatesVectorForm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/96 Testing: Objects.GroundStationStates
+44/96 Test: Objects.GroundStationStates
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.GroundStationStates" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.GroundStationStates" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.GroundStationStates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.GroundStationStates
+[       OK ] Objects.GroundStationStates (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.GroundStationStates" end time: Dec 23 16:34 MSK
+"Objects.GroundStationStates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/96 Testing: Objects.OrbitalElementsTbk
+45/96 Test: Objects.OrbitalElementsTbk
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.OrbitalElementsTbk" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.OrbitalElementsTbk" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.OrbitalElementsTbk
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.OrbitalElementsTbk
+[       OK ] Objects.OrbitalElementsTbk (1 ms)
+[----------] 1 test from Objects (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.OrbitalElementsTbk" end time: Dec 23 16:34 MSK
+"Objects.OrbitalElementsTbk" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/96 Testing: Objects.OrbitalElementsFromTle
+46/96 Test: Objects.OrbitalElementsFromTle
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.OrbitalElementsFromTle" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.OrbitalElementsFromTle" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.OrbitalElementsFromTle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.OrbitalElementsFromTle
+[       OK ] Objects.OrbitalElementsFromTle (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.OrbitalElementsFromTle" end time: Dec 23 16:34 MSK
+"Objects.OrbitalElementsFromTle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/96 Testing: Objects.OrbitalElementsGpsAlmanac
+47/96 Test: Objects.OrbitalElementsGpsAlmanac
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.OrbitalElementsGpsAlmanac" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.OrbitalElementsGpsAlmanac" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.OrbitalElementsGpsAlmanac
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.OrbitalElementsGpsAlmanac
+[       OK ] Objects.OrbitalElementsGpsAlmanac (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.OrbitalElementsGpsAlmanac" end time: Dec 23 16:34 MSK
+"Objects.OrbitalElementsGpsAlmanac" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/96 Testing: Objects.PhysicalProperties
+48/96 Test: Objects.PhysicalProperties
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.PhysicalProperties" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.PhysicalProperties" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.PhysicalProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.PhysicalProperties
+[       OK ] Objects.PhysicalProperties (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.PhysicalProperties" end time: Dec 23 16:34 MSK
+"Objects.PhysicalProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/96 Testing: Objects.AttitudeAndPointAt
+49/96 Test: Objects.AttitudeAndPointAt
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.AttitudeAndPointAt" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.AttitudeAndPointAt" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.AttitudeAndPointAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.AttitudeAndPointAt
+[       OK ] Objects.AttitudeAndPointAt (1 ms)
+[----------] 1 test from Objects (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.AttitudeAndPointAt" end time: Dec 23 16:34 MSK
+"Objects.AttitudeAndPointAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/96 Testing: Objects.UpdateSatelliteEpochStates
+50/96 Test: Objects.UpdateSatelliteEpochStates
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=Objects.UpdateSatelliteEpochStates" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"Objects.UpdateSatelliteEpochStates" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Objects.UpdateSatelliteEpochStates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Objects
+[ RUN      ] Objects.UpdateSatelliteEpochStates
+[       OK ] Objects.UpdateSatelliteEpochStates (0 ms)
+[----------] 1 test from Objects (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Objects.UpdateSatelliteEpochStates" end time: Dec 23 16:34 MSK
+"Objects.UpdateSatelliteEpochStates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/96 Testing: ScenarioConstruction.Defaults
+51/96 Test: ScenarioConstruction.Defaults
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioConstruction.Defaults" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioConstruction.Defaults" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioConstruction.Defaults
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioConstruction
+[ RUN      ] ScenarioConstruction.Defaults
+[       OK ] ScenarioConstruction.Defaults (0 ms)
+[----------] 1 test from ScenarioConstruction (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioConstruction.Defaults" end time: Dec 23 16:34 MSK
+"ScenarioConstruction.Defaults" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/96 Testing: ScenarioConstruction.WithTimes
+52/96 Test: ScenarioConstruction.WithTimes
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioConstruction.WithTimes" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioConstruction.WithTimes" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioConstruction.WithTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioConstruction
+[ RUN      ] ScenarioConstruction.WithTimes
+[       OK ] ScenarioConstruction.WithTimes (0 ms)
+[----------] 1 test from ScenarioConstruction (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioConstruction.WithTimes" end time: Dec 23 16:34 MSK
+"ScenarioConstruction.WithTimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/96 Testing: ScenarioConstruction.InvalidArguments
+53/96 Test: ScenarioConstruction.InvalidArguments
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioConstruction.InvalidArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioConstruction.InvalidArguments" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioConstruction.InvalidArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioConstruction
+[ RUN      ] ScenarioConstruction.InvalidArguments
+[       OK ] ScenarioConstruction.InvalidArguments (0 ms)
+[----------] 1 test from ScenarioConstruction (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioConstruction.InvalidArguments" end time: Dec 23 16:34 MSK
+"ScenarioConstruction.InvalidArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/96 Testing: ScenarioProperties.ManualMode
+54/96 Test: ScenarioProperties.ManualMode
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.ManualMode" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.ManualMode" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.ManualMode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.ManualMode
+[       OK ] ScenarioProperties.ManualMode (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.ManualMode" end time: Dec 23 16:34 MSK
+"ScenarioProperties.ManualMode" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/96 Testing: ScenarioProperties.AutoModeThrows
+55/96 Test: ScenarioProperties.AutoModeThrows
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.AutoModeThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.AutoModeThrows" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.AutoModeThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.AutoModeThrows
+[       OK ] ScenarioProperties.AutoModeThrows (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.AutoModeThrows" end time: Dec 23 16:34 MSK
+"ScenarioProperties.AutoModeThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/96 Testing: ScenarioProperties.NeedToSimulateAndAutoSimulate
+56/96 Test: ScenarioProperties.NeedToSimulateAndAutoSimulate
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.NeedToSimulateAndAutoSimulate" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.NeedToSimulateAndAutoSimulate" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.NeedToSimulateAndAutoSimulate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.NeedToSimulateAndAutoSimulate
+[       OK ] ScenarioProperties.NeedToSimulateAndAutoSimulate (3 ms)
+[----------] 1 test from ScenarioProperties (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.NeedToSimulateAndAutoSimulate" end time: Dec 23 16:34 MSK
+"ScenarioProperties.NeedToSimulateAndAutoSimulate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/96 Testing: ScenarioProperties.CentralBodyOptionsDefaults
+57/96 Test: ScenarioProperties.CentralBodyOptionsDefaults
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.CentralBodyOptionsDefaults" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.CentralBodyOptionsDefaults" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.CentralBodyOptionsDefaults
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.CentralBodyOptionsDefaults
+[       OK ] ScenarioProperties.CentralBodyOptionsDefaults (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.CentralBodyOptionsDefaults" end time: Dec 23 16:34 MSK
+"ScenarioProperties.CentralBodyOptionsDefaults" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/96 Testing: ScenarioProperties.CentralBodyOptionsSetters
+58/96 Test: ScenarioProperties.CentralBodyOptionsSetters
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.CentralBodyOptionsSetters" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.CentralBodyOptionsSetters" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.CentralBodyOptionsSetters
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.CentralBodyOptionsSetters
+[       OK ] ScenarioProperties.CentralBodyOptionsSetters (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.CentralBodyOptionsSetters" end time: Dec 23 16:34 MSK
+"ScenarioProperties.CentralBodyOptionsSetters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/96 Testing: ScenarioProperties.CentralBodyOptionsDuringRun
+59/96 Test: ScenarioProperties.CentralBodyOptionsDuringRun
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.CentralBodyOptionsDuringRun" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.CentralBodyOptionsDuringRun" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.CentralBodyOptionsDuringRun
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.CentralBodyOptionsDuringRun
+[       OK ] ScenarioProperties.CentralBodyOptionsDuringRun (4 ms)
+[----------] 1 test from ScenarioProperties (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.CentralBodyOptionsDuringRun" end time: Dec 23 16:34 MSK
+"ScenarioProperties.CentralBodyOptionsDuringRun" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/96 Testing: ScenarioProperties.ValidateAtmosFlagsOk
+60/96 Test: ScenarioProperties.ValidateAtmosFlagsOk
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.ValidateAtmosFlagsOk" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.ValidateAtmosFlagsOk" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.ValidateAtmosFlagsOk
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.ValidateAtmosFlagsOk
+[       OK ] ScenarioProperties.ValidateAtmosFlagsOk (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.ValidateAtmosFlagsOk" end time: Dec 23 16:34 MSK
+"ScenarioProperties.ValidateAtmosFlagsOk" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/96 Testing: ScenarioProperties.ValidateAtmosFlagsThrows
+61/96 Test: ScenarioProperties.ValidateAtmosFlagsThrows
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.ValidateAtmosFlagsThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.ValidateAtmosFlagsThrows" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.ValidateAtmosFlagsThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.ValidateAtmosFlagsThrows
+[       OK ] ScenarioProperties.ValidateAtmosFlagsThrows (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.ValidateAtmosFlagsThrows" end time: Dec 23 16:34 MSK
+"ScenarioProperties.ValidateAtmosFlagsThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/96 Testing: ScenarioProperties.NumericalPropagatorDefaults
+62/96 Test: ScenarioProperties.NumericalPropagatorDefaults
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.NumericalPropagatorDefaults" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.NumericalPropagatorDefaults" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.NumericalPropagatorDefaults
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.NumericalPropagatorDefaults
+[       OK ] ScenarioProperties.NumericalPropagatorDefaults (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.NumericalPropagatorDefaults" end time: Dec 23 16:34 MSK
+"ScenarioProperties.NumericalPropagatorDefaults" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/96 Testing: ScenarioProperties.NumericalPropagatorWithOptions
+63/96 Test: ScenarioProperties.NumericalPropagatorWithOptions
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.NumericalPropagatorWithOptions" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.NumericalPropagatorWithOptions" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.NumericalPropagatorWithOptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.NumericalPropagatorWithOptions
+[       OK ] ScenarioProperties.NumericalPropagatorWithOptions (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.NumericalPropagatorWithOptions" end time: Dec 23 16:34 MSK
+"ScenarioProperties.NumericalPropagatorWithOptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/96 Testing: ScenarioProperties.NumericalPropagatorValidation
+64/96 Test: ScenarioProperties.NumericalPropagatorValidation
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioProperties.NumericalPropagatorValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioProperties.NumericalPropagatorValidation" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioProperties.NumericalPropagatorValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioProperties
+[ RUN      ] ScenarioProperties.NumericalPropagatorValidation
+[       OK ] ScenarioProperties.NumericalPropagatorValidation (0 ms)
+[----------] 1 test from ScenarioProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioProperties.NumericalPropagatorValidation" end time: Dec 23 16:34 MSK
+"ScenarioProperties.NumericalPropagatorValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/96 Testing: ScenarioAdvance.RestartReset
+65/96 Test: ScenarioAdvance.RestartReset
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioAdvance.RestartReset" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioAdvance.RestartReset" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioAdvance.RestartReset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioAdvance
+[ RUN      ] ScenarioAdvance.RestartReset
+[       OK ] ScenarioAdvance.RestartReset (7 ms)
+[----------] 1 test from ScenarioAdvance (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioAdvance.RestartReset" end time: Dec 23 16:34 MSK
+"ScenarioAdvance.RestartReset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/96 Testing: ScenarioAdvance.AutoModeThrows
+66/96 Test: ScenarioAdvance.AutoModeThrows
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioAdvance.AutoModeThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioAdvance.AutoModeThrows" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioAdvance.AutoModeThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioAdvance
+[ RUN      ] ScenarioAdvance.AutoModeThrows
+[       OK ] ScenarioAdvance.AutoModeThrows (0 ms)
+[----------] 1 test from ScenarioAdvance (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioAdvance.AutoModeThrows" end time: Dec 23 16:34 MSK
+"ScenarioAdvance.AutoModeThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/96 Testing: ScenarioAdvance.BatchEqualsAdvance
+67/96 Test: ScenarioAdvance.BatchEqualsAdvance
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioAdvance.BatchEqualsAdvance" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioAdvance.BatchEqualsAdvance" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioAdvance.BatchEqualsAdvance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioAdvance
+[ RUN      ] ScenarioAdvance.BatchEqualsAdvance
+[       OK ] ScenarioAdvance.BatchEqualsAdvance (7 ms)
+[----------] 1 test from ScenarioAdvance (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioAdvance.BatchEqualsAdvance" end time: Dec 23 16:34 MSK
+"ScenarioAdvance.BatchEqualsAdvance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/96 Testing: ScenarioAdvance.Delete
+68/96 Test: ScenarioAdvance.Delete
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioAdvance.Delete" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioAdvance.Delete" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioAdvance.Delete
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioAdvance
+[ RUN      ] ScenarioAdvance.Delete
+[       OK ] ScenarioAdvance.Delete (3 ms)
+[----------] 1 test from ScenarioAdvance (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioAdvance.Delete" end time: Dec 23 16:34 MSK
+"ScenarioAdvance.Delete" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/96 Testing: ScenarioSatellite.NameValueOptions
+69/96 Test: ScenarioSatellite.NameValueOptions
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.NameValueOptions" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.NameValueOptions" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.NameValueOptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.NameValueOptions
+[       OK ] ScenarioSatellite.NameValueOptions (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.NameValueOptions" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.NameValueOptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/96 Testing: ScenarioSatellite.PositionalForm
+70/96 Test: ScenarioSatellite.PositionalForm
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.PositionalForm" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.PositionalForm" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.PositionalForm
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.PositionalForm
+[       OK ] ScenarioSatellite.PositionalForm (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.PositionalForm" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.PositionalForm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/96 Testing: ScenarioSatellite.FromPropagatorObjects
+71/96 Test: ScenarioSatellite.FromPropagatorObjects
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.FromPropagatorObjects" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.FromPropagatorObjects" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.FromPropagatorObjects
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.FromPropagatorObjects
+[       OK ] ScenarioSatellite.FromPropagatorObjects (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.FromPropagatorObjects" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.FromPropagatorObjects" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/96 Testing: ScenarioSatellite.FromPositionTable
+72/96 Test: ScenarioSatellite.FromPositionTable
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.FromPositionTable" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.FromPositionTable" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.FromPositionTable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.FromPositionTable
+[       OK ] ScenarioSatellite.FromPositionTable (43 ms)
+[----------] 1 test from ScenarioSatellite (43 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (43 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.FromPositionTable" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.FromPositionTable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/96 Testing: ScenarioSatellite.FromTimeseries
+73/96 Test: ScenarioSatellite.FromTimeseries
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.FromTimeseries" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.FromTimeseries" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.FromTimeseries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.FromTimeseries
+[       OK ] ScenarioSatellite.FromTimeseries (20 ms)
+[----------] 1 test from ScenarioSatellite (20 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (20 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.FromTimeseries" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.FromTimeseries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/96 Testing: ScenarioSatellite.DisplayProperties
+74/96 Test: ScenarioSatellite.DisplayProperties
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.DisplayProperties" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.DisplayProperties" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.DisplayProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.DisplayProperties
+[       OK ] ScenarioSatellite.DisplayProperties (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.DisplayProperties" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.DisplayProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/96 Testing: ScenarioSatellite.ColorParsing
+75/96 Test: ScenarioSatellite.ColorParsing
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.ColorParsing" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.ColorParsing" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.ColorParsing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.ColorParsing
+[       OK ] ScenarioSatellite.ColorParsing (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.ColorParsing" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.ColorParsing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/96 Testing: ScenarioSatellite.DisplayValidation
+76/96 Test: ScenarioSatellite.DisplayValidation
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.DisplayValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.DisplayValidation" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.DisplayValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.DisplayValidation
+[       OK ] ScenarioSatellite.DisplayValidation (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.DisplayValidation" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.DisplayValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/96 Testing: ScenarioSatellite.DisplayBroadcasting
+77/96 Test: ScenarioSatellite.DisplayBroadcasting
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioSatellite.DisplayBroadcasting" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioSatellite.DisplayBroadcasting" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioSatellite.DisplayBroadcasting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioSatellite
+[ RUN      ] ScenarioSatellite.DisplayBroadcasting
+[       OK ] ScenarioSatellite.DisplayBroadcasting (0 ms)
+[----------] 1 test from ScenarioSatellite (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSatellite.DisplayBroadcasting" end time: Dec 23 16:34 MSK
+"ScenarioSatellite.DisplayBroadcasting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/96 Testing: ScenarioGroundStation.Factory
+78/96 Test: ScenarioGroundStation.Factory
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.Factory" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.Factory" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.Factory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.Factory
+[       OK ] ScenarioGroundStation.Factory (0 ms)
+[----------] 1 test from ScenarioGroundStation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.Factory" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.Factory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/96 Testing: ScenarioGroundStation.PhysicalProperties
+79/96 Test: ScenarioGroundStation.PhysicalProperties
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.PhysicalProperties" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.PhysicalProperties" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.PhysicalProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.PhysicalProperties
+[       OK ] ScenarioGroundStation.PhysicalProperties (0 ms)
+[----------] 1 test from ScenarioGroundStation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.PhysicalProperties" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.PhysicalProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/96 Testing: ScenarioGroundStation.WalkerDelta
+80/96 Test: ScenarioGroundStation.WalkerDelta
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.WalkerDelta" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.WalkerDelta" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.WalkerDelta
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.WalkerDelta
+[       OK ] ScenarioGroundStation.WalkerDelta (1 ms)
+[----------] 1 test from ScenarioGroundStation (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.WalkerDelta" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.WalkerDelta" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/96 Testing: ScenarioGroundStation.WalkerStar
+81/96 Test: ScenarioGroundStation.WalkerStar
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.WalkerStar" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.WalkerStar" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.WalkerStar
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.WalkerStar
+[       OK ] ScenarioGroundStation.WalkerStar (0 ms)
+[----------] 1 test from ScenarioGroundStation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.WalkerStar" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.WalkerStar" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/96 Testing: ScenarioGroundStation.FactoryGuardsAndDefaultTimes
+82/96 Test: ScenarioGroundStation.FactoryGuardsAndDefaultTimes
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.FactoryGuardsAndDefaultTimes" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.FactoryGuardsAndDefaultTimes" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.FactoryGuardsAndDefaultTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.FactoryGuardsAndDefaultTimes
+[       OK ] ScenarioGroundStation.FactoryGuardsAndDefaultTimes (1 ms)
+[----------] 1 test from ScenarioGroundStation (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.FactoryGuardsAndDefaultTimes" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.FactoryGuardsAndDefaultTimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/96 Testing: ScenarioGroundStation.FactoryScenarioSimulation
+83/96 Test: ScenarioGroundStation.FactoryScenarioSimulation
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGroundStation.FactoryScenarioSimulation" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGroundStation.FactoryScenarioSimulation" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGroundStation.FactoryScenarioSimulation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGroundStation
+[ RUN      ] ScenarioGroundStation.FactoryScenarioSimulation
+[       OK ] ScenarioGroundStation.FactoryScenarioSimulation (1 ms)
+[----------] 1 test from ScenarioGroundStation (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGroundStation.FactoryScenarioSimulation" end time: Dec 23 16:34 MSK
+"ScenarioGroundStation.FactoryScenarioSimulation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/96 Testing: ScenarioGimbalPlatform.GimbalFactory
+84/96 Test: ScenarioGimbalPlatform.GimbalFactory
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.GimbalFactory" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.GimbalFactory" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.GimbalFactory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.GimbalFactory
+[       OK ] ScenarioGimbalPlatform.GimbalFactory (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.GimbalFactory" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.GimbalFactory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/96 Testing: ScenarioGimbalPlatform.GimbalValidation
+85/96 Test: ScenarioGimbalPlatform.GimbalValidation
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.GimbalValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.GimbalValidation" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.GimbalValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.GimbalValidation
+[       OK ] ScenarioGimbalPlatform.GimbalValidation (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.GimbalValidation" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.GimbalValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/96 Testing: ScenarioGimbalPlatform.PlatformTrajectory
+86/96 Test: ScenarioGimbalPlatform.PlatformTrajectory
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformTrajectory" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformTrajectory" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformTrajectory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformTrajectory
+[       OK ] ScenarioGimbalPlatform.PlatformTrajectory (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformTrajectory" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformTrajectory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/96 Testing: ScenarioGimbalPlatform.PlatformTables
+87/96 Test: ScenarioGimbalPlatform.PlatformTables
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformTables" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformTables" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformTables
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformTables
+[       OK ] ScenarioGimbalPlatform.PlatformTables (1 ms)
+[----------] 1 test from ScenarioGimbalPlatform (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformTables" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformTables" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/96 Testing: ScenarioGimbalPlatform.PlatformMultiTables
+88/96 Test: ScenarioGimbalPlatform.PlatformMultiTables
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformMultiTables" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformMultiTables" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformMultiTables
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformMultiTables
+[       OK ] ScenarioGimbalPlatform.PlatformMultiTables (1 ms)
+[----------] 1 test from ScenarioGimbalPlatform (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformMultiTables" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformMultiTables" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/96 Testing: ScenarioGimbalPlatform.PlatformDefaultTimes
+89/96 Test: ScenarioGimbalPlatform.PlatformDefaultTimes
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformDefaultTimes" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformDefaultTimes" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformDefaultTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformDefaultTimes
+[       OK ] ScenarioGimbalPlatform.PlatformDefaultTimes (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformDefaultTimes" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformDefaultTimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/96 Testing: ScenarioGimbalPlatform.PlatformValidation
+90/96 Test: ScenarioGimbalPlatform.PlatformValidation
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformValidation" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformValidation
+[       OK ] ScenarioGimbalPlatform.PlatformValidation (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformValidation" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/96 Testing: ScenarioGimbalPlatform.PlatformAsGimbalParent
+91/96 Test: ScenarioGimbalPlatform.PlatformAsGimbalParent
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.PlatformAsGimbalParent" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.PlatformAsGimbalParent" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.PlatformAsGimbalParent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.PlatformAsGimbalParent
+[       OK ] ScenarioGimbalPlatform.PlatformAsGimbalParent (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.PlatformAsGimbalParent" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.PlatformAsGimbalParent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+92/96 Testing: ScenarioGimbalPlatform.MountedAssetFactories
+92/96 Test: ScenarioGimbalPlatform.MountedAssetFactories
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.MountedAssetFactories" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.MountedAssetFactories" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.MountedAssetFactories
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.MountedAssetFactories
+[       OK ] ScenarioGimbalPlatform.MountedAssetFactories (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.MountedAssetFactories" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.MountedAssetFactories" time elapsed: 00:00:00
+----------------------------------------------------------
+
+93/96 Testing: ScenarioGimbalPlatform.AnalysisFactories
+93/96 Test: ScenarioGimbalPlatform.AnalysisFactories
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioGimbalPlatform.AnalysisFactories" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioGimbalPlatform.AnalysisFactories" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioGimbalPlatform.AnalysisFactories
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioGimbalPlatform
+[ RUN      ] ScenarioGimbalPlatform.AnalysisFactories
+[       OK ] ScenarioGimbalPlatform.AnalysisFactories (0 ms)
+[----------] 1 test from ScenarioGimbalPlatform (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioGimbalPlatform.AnalysisFactories" end time: Dec 23 16:34 MSK
+"ScenarioGimbalPlatform.AnalysisFactories" time elapsed: 00:00:00
+----------------------------------------------------------
+
+94/96 Testing: ScenarioStates.History
+94/96 Test: ScenarioStates.History
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioStates.History" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioStates.History" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioStates.History
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioStates
+[ RUN      ] ScenarioStates.History
+[       OK ] ScenarioStates.History (0 ms)
+[----------] 1 test from ScenarioStates (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioStates.History" end time: Dec 23 16:34 MSK
+"ScenarioStates.History" time elapsed: 00:00:00
+----------------------------------------------------------
+
+95/96 Testing: ScenarioStates.AtTime
+95/96 Test: ScenarioStates.AtTime
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioStates.AtTime" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioStates.AtTime" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioStates.AtTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioStates
+[ RUN      ] ScenarioStates.AtTime
+[       OK ] ScenarioStates.AtTime (1 ms)
+[----------] 1 test from ScenarioStates (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioStates.AtTime" end time: Dec 23 16:34 MSK
+"ScenarioStates.AtTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+96/96 Testing: ScenarioStates.VectorForm
+96/96 Test: ScenarioStates.VectorForm
+Command: "/home/victor/Desktop/success_pp/satellite_scenario/build/scenario_tests" "--gtest_filter=ScenarioStates.VectorForm" "--gtest_also_run_disabled_tests"
+Directory: /home/victor/Desktop/success_pp/satellite_scenario/build
+"ScenarioStates.VectorForm" start time: Dec 23 16:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioStates.VectorForm
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioStates
+[ RUN      ] ScenarioStates.VectorForm
+[       OK ] ScenarioStates.VectorForm (1 ms)
+[----------] 1 test from ScenarioStates (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioStates.VectorForm" end time: Dec 23 16:34 MSK
+"ScenarioStates.VectorForm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 23 16:34 MSK
