@@ -18,6 +18,7 @@
 //   набор опций NumericalPropagatorOptions (файл simulator.h).
 #include "scenario/satellite_scenario.h"
 
+#include <algorithm>
 #include <cmath>
 #include <string>
 #include <vector>
@@ -31,6 +32,50 @@ namespace {
 
 // _SSC_MSG (so_satellite_scenario.jl).
 const char* const kSscMsg = "satelliteScenario: ";
+
+// so_numericalpropagatoroptions.jl: мапперы имён моделей (сценарный ->
+// внутренний регистр NumericalPropagator).
+std::string MapGravitationalPotentialModel(const std::string& name) {
+  if (name == "spherical-harmonics") {
+    return "SphericalHarmonics";
+  }
+  if (name == "point-mass") {
+    return "PointMass";
+  }
+  if (name == "oblate-ellipsoid") {
+    return "OblateEllipsoid";
+  }
+  return name;
+}
+
+std::string MapEclipseModel(const std::string& name) {
+  if (name == "dual-cone") {
+    return "DualCone";
+  }
+  if (name == "cylindrical") {
+    return "Cylindrical";
+  }
+  return name;
+}
+
+std::string MapPlanetaryEphemerisModel(const std::string& name) {
+  if (name == "de405") {
+    return "DE405";
+  }
+  if (name == "de421") {
+    return "DE421";
+  }
+  if (name == "de423") {
+    return "DE423";
+  }
+  if (name == "de430") {
+    return "DE430";
+  }
+  if (name == "de432t") {
+    return "DE432t";
+  }
+  return name;
+}
 
 // _SSC_DEFAULT_* (so_satellite_scenario.jl). _SSC_MU = kSscMu (constants.h).
 constexpr double kDefaultNumSamples = 100.0;
@@ -355,13 +400,35 @@ const NumericalPropagatorOptions& SatelliteScenario::ConfigureNumericalPropagato
 
   ValidateAtmosFlags(options.atmos_flags);
 
+  // so_numericalpropagatoroptions.jl: ODESolver in _ODESolvers.
+  static const std::vector<std::string> kOdeSolvers = {
+      "ode45", "ode23", "ode78", "ode89", "ode113",
+      "ode15s", "ode23s", "ode23t", "ode23tb"};
+  if (std::find(kOdeSolvers.begin(), kOdeSolvers.end(), options.ode_solver) ==
+      kOdeSolvers.end()) {
+    std::string joined;
+    for (const std::string& solver : kOdeSolvers) {
+      if (!joined.empty()) {
+        joined += ", ";
+      }
+      joined += solver;
+    }
+    throw ScenarioError(std::string(kSscMsg) +
+                        "`ODESolver` must be one of: " + joined);
+  }
+
   numerical_propagator_options_ = options;
   // Julia: updateNumericalPropagatorOptions!(options, sim.NumericalPropagator,
   // StartTime, StopTime) — перенос конфигурации в NumericalPropagatorConfig.
+  // Имена моделей маппятся так же, как в Julia
+  // (so_numericalpropagatoroptions.jl: _GravitationalPotentialModels,
+  // _EclipseModels, _PlanetaryEphemerisModels): "spherical-harmonics" ->
+  // "SphericalHarmonics", "dual-cone" -> "DualCone", "de405" -> "DE405".
   NumericalPropagatorConfig& config = simulator_->numerical_propagator;
   config.ode_solver = numerical_propagator_options_->ode_solver;
   config.gravitational_potential_model =
-      numerical_propagator_options_->gravitational_potential_model;
+      MapGravitationalPotentialModel(numerical_propagator_options_
+                                         ->gravitational_potential_model);
   config.spherical_harmonic_model = numerical_propagator_options_->spherical_harmonic_model;
   config.spherical_harmonic_degree = numerical_propagator_options_->spherical_harmonic_degree;
   config.include_atmos_drag = numerical_propagator_options_->include_atmos_drag;
@@ -372,9 +439,10 @@ const NumericalPropagatorOptions& SatelliteScenario::ConfigureNumericalPropagato
   config.third_body_gravity_source = numerical_propagator_options_->third_body_gravity_source;
   config.include_srp = numerical_propagator_options_->include_srp;
   config.solar_flux_pressure = numerical_propagator_options_->solar_flux_pressure;
-  config.eclipse_model = numerical_propagator_options_->eclipse_model;
+  config.eclipse_model = MapEclipseModel(numerical_propagator_options_->eclipse_model);
   config.include_lunar_eclipse = numerical_propagator_options_->include_lunar_eclipse;
-  config.planetary_ephemeris_model = numerical_propagator_options_->planetary_ephemeris_model;
+  config.planetary_ephemeris_model =
+      MapPlanetaryEphemerisModel(numerical_propagator_options_->planetary_ephemeris_model);
   config.environment_data_start_time = simulator_->start_time;
   config.environment_data_end_time = simulator_->stop_time;
 

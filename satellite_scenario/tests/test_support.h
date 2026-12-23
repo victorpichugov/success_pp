@@ -12,12 +12,14 @@
 #include <filesystem>
 #include <string>
 
+#include "scenario/core/color.h"
 #include "scenario/core/linalg.h"
 
 namespace test_support {
 
 // Каталог с файлами данных: переменная окружения SCENARIO_TEST_DATA, иначе
-// каталог data рядом с исходным файлом теста, иначе ./tests/data.
+// каталог data рядом с исходным файлом теста (tests/test_support.h -> tests/data),
+// иначе ./tests/data.
 inline std::string DataPath(const std::string& file_name) {
   const char* env = std::getenv("SCENARIO_TEST_DATA");
   if (env != nullptr) {
@@ -27,12 +29,10 @@ inline std::string DataPath(const std::string& file_name) {
     }
   }
   const std::filesystem::path here = std::filesystem::path(__FILE__).parent_path();
-  for (const std::filesystem::path& candidate :
-       {here / "data", here / "tests" / "data", std::filesystem::path("tests/data") /
-                                                     file_name}) {
-    const std::filesystem::path full = candidate.filename() == file_name
-                                           ? candidate
-                                           : candidate / file_name;
+  for (const std::filesystem::path& candidate : {here / "data",
+                                                 here / "tests" / "data",
+                                                 std::filesystem::path("tests/data")}) {
+    const std::filesystem::path full = candidate / file_name;
     if (std::filesystem::exists(full)) {
       return full.string();
     }

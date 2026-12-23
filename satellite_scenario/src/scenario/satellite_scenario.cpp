@@ -179,6 +179,9 @@ SatelliteScenario::AssetStates ObjectStateHistory(const Simulator& sim, const Ob
                                                   const std::string& frame, int n) {
   SatelliteScenario::AssetStates states;
   if (n == 0) {
+    // Julia: zeros(Float64, 3, 0) — матрицы 3 x 0 (не 0 x 0).
+    states.position = Matrix(3, 0);
+    states.velocity = Matrix(3, 0);
     return states;
   }
   const std::size_t count = static_cast<std::size_t>(n);
@@ -780,6 +783,223 @@ std::shared_ptr<Platform> SatelliteScenario::AddPlatform(
   ExtendDefaultWindowTrajectory(trajectory->position_table());
   return simulator_->platforms[static_cast<std::size_t>(
       simulator_->FindPlatformIndex(id))];
+}
+
+// === states(scenario, [ids]; CoordinateFrame) (so_satellite.jl:
+// states(obj, refs::AbstractVector; CoordinateFrame)) — 3 x n x m выдача.
+//
+// Отклонение: Julia возвращает один 3D-массив Array{Float64,3}; C++ Matrix
+// плоский, поэтому MultiAssetStates несёт 2D-матрицы position/velocity (3 x n)
+// и вектор AssetStates по каждому id (доступ кslice pos[:, :, k] через
+// assets[k].position; тесты сравнивают 2D-срезы).
+SatelliteScenario::MultiAssetStates SatelliteScenario::States(
+    const std::vector<std::int64_t>& ids, const std::string& frame) const {
+  Simulator* sim = simulator_.get();
+  ValidateStateFrame(frame);
+  EnsureSimulated(sim);
+
+  MultiAssetStates out;
+  if (ids.empty()) {
+    // Julia: isempty(refs) && throw(ArgumentError("`ids` must be a nonempty
+    // vector.")).
+    throw ScenarioError(std::string(kAssetMsg) + "`ids` must be a nonempty vector.");
+  }
+
+  out.assets.reserve(ids.size());
+  for (const std::int64_t id : ids) {
+    AssetStates states = States(id, frame);
+    out.assets.push_back(std::move(states));
+  }
+
+  const std::size_t m = ids.size();
+  const std::size_t cols = out.assets.front().position.cols();
+  out.position = Matrix(3, cols);
+  out.velocity = Matrix(3, cols);
+  for (std::size_t k = 0; k < m; ++k) {
+    const Matrix& position_k = out.assets[k].position;
+    const Matrix& velocity_k = out.assets[k].velocity;
+    for (std::size_t r = 0; r < 3 && r < position_k.rows(); ++r) {
+      for (std::size_t c = 0; c < cols; ++c) {
+        out.position.at(r, c) = position_k.at(r, c);
+        out.velocity.at(r, c) = velocity_k.at(r, c);
+      }
+    }
+  }
+  out.time = out.assets.front().time;
+  return out;
+}
+
+// === physicalProperties(scenario, id) (so_satellite.jl: _physical_properties)
+SatelliteScenario::PhysicalPropertiesSnapshot SatelliteScenario::PhysicalProperties(
+    std::int64_t asset_id) const {
+  Simulator* sim = simulator_.get();
+  EnsureMemoized();
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+
+  PhysicalPropertiesSnapshot snapshot;
+  snapshot.mass = satellite->mass();
+  snapshot.drag_coefficient = satellite->drag_coefficient();
+  snapshot.drag_area = satellite->drag_area();
+  snapshot.reflectivity_coefficient = satellite->reflectivity_coefficient();
+  snapshot.srp_area = satellite->srp_area();
+  return snapshot;
+}
+
+// === updatePhysicalProperties(scenario, id; kwargs) (so_satellite.jl:
+// _update_physical_properties + updatePhysicalProperties(sat; kwargs...)) ===
+SatelliteScenario::PhysicalPropertiesSnapshot SatelliteScenario::UpdatePhysicalProperties(
+    std::int64_t asset_id, std::optional<double> mass,
+    std::optional<double> drag_coefficient, std::optional<double> drag_area,
+    std::optional<double> reflectivity_coefficient, std::optional<double> srp_area) {
+  CheckScenarioEditable("physical properties");
+
+  Simulator* sim = simulator_.get();
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+
+  bool changed = false;
+  // apply: значение проходит валидацию set_* и меняется только при отличии.
+  auto apply = [&satellite, &changed](double value, double& target,
+                                      void (Satellite::*setter)(double)) {
+    if (target != value) {
+      (satellite->*setter)(value);
+      target = value;
+      changed = true;
+    }
+  };
+  // Значения проверены в Satellite::set_* (конечность, Mass > 0, остальные >= 0).
+  if (mass.has_value()) {
+    apply(*mass, satellite->mass_ref(), &Satellite::set_mass);
+  }
+  if (drag_coefficient.has_value()) {
+    apply(*drag_coefficient, satellite->drag_coefficient_ref(),
+          &Satellite::set_drag_coefficient);
+  }
+  if (drag_area.has_value()) {
+    apply(*drag_area, satellite->drag_area_ref(), &Satellite::set_drag_area);
+  }
+  if (reflectivity_coefficient.has_value()) {
+    apply(*reflectivity_coefficient, satellite->reflectivity_coefficient_ref(),
+          &Satellite::set_reflectivity_coefficient);
+  }
+  if (srp_area.has_value()) {
+    apply(*srp_area, satellite->srp_area_ref(), &Satellite::set_srp_area);
+  }
+
+  if (changed) {
+    MarkNeedToSimulate();
+  }
+  return PhysicalProperties(asset_id);
+}
+
+// === pointAt(scenario, id, target) (so_satellite.jl: _point_at,
+// so_Simulator.jl: _apply_point_at!(sim, id, target::Integer)) ===
+//
+// Julia: _asset_kind(sim, targetID) -> :satellite/:groundstation/:platform;
+// mode = satellite -> 1, platform -> 7, groundstation -> 2; иначе ArgumentError.
+// _check_not_self_pointing отклоняет наведение на себя.
+std::int64_t SatelliteScenario::PointAt(std::int64_t asset_id,
+                                        std::int64_t target_id) {
+  CheckScenarioEditable("pointAt");
+
+  Simulator* sim = simulator_.get();
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  const int target_type = internal::NodeType(sim, target_id);
+  if (target_type != kSatellite && target_type != kGroundStation &&
+      target_type != kPlatform) {
+    throw ScenarioError(std::string(kSscMsg) +
+                        "`pointAt` target must be a satellite, platform, ground "
+                        "station, coordinates vector, or \"nadir\".");
+  }
+
+  satellite->PointAtObject(target_id, target_type);
+  MarkNeedToSimulate();
+  return satellite->id();
+}
+
+// === pointAt(scenario, id, [lat; lon; alt]) (so_satellite.jl) ===
+void SatelliteScenario::PointAt(std::int64_t asset_id,
+                                const std::vector<double>& lat_lon_alt) {
+  CheckScenarioEditable("pointAt");
+
+  Simulator* sim = simulator_.get();
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  satellite->PointAtCoordinates(lat_lon_alt);
+  MarkNeedToSimulate();
+}
+
+// === pointAt(scenario, id, "nadir") (so_satellite.jl) ===
+void SatelliteScenario::PointAt(std::int64_t asset_id, const std::string& mode) {
+  CheckScenarioEditable("pointAt");
+
+  Simulator* sim = simulator_.get();
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  satellite->PointAtMode(mode);
+  MarkNeedToSimulate();
+}
+
+// === attitude / attitudeHistory (objectStateHistory.jl: _object_attitude_history
+// / _object_current_attitude; so_satellite.jl: _attitude / _attitude_history) ===
+Vec3 SatelliteScenario::Attitude(std::int64_t asset_id) const {
+  Simulator* sim = simulator_.get();
+  ValidateStateFrame("inertial");  // только проверка SimID-индекса
+  EnsureSimulated(sim);
+
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  // _object_current_attitude: в auto-режиме берём AttitudeHistory[time_index],
+  // иначе текущее значение.
+  const int n = sim->time_index;
+  const Matrix& history = satellite->attitude_history();
+  if (sim->simulation_mode == kModeAuto && n > 0 && history.cols() >= static_cast<std::size_t>(n)) {
+    const std::size_t index = static_cast<std::size_t>(n - 1);
+    return Vec3{history.at(0, index), history.at(1, index), history.at(2, index)};
+  }
+  return satellite->attitude();
+}
+
+Matrix SatelliteScenario::AttitudeHistory(std::int64_t asset_id) const {
+  Simulator* sim = simulator_.get();
+  EnsureSimulated(sim);
+
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  const Matrix& history = satellite->attitude_history();
+  const int n = sim->time_index;
+  if (n == 0 || history.empty()) {
+    return Matrix(3, 0);
+  }
+  const std::size_t cols = std::min(history.cols(), static_cast<std::size_t>(n));
+  return history.FirstColumns(cols);
+}
+
+// === itrf2BodyTransform / itrf2BodyTransformHistory (objectStateHistory.jl:
+// _object_transform_history / _object_current_transform) ===
+Dcm SatelliteScenario::Itrf2BodyTransform(std::int64_t asset_id) const {
+  Simulator* sim = simulator_.get();
+  EnsureSimulated(sim);
+
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  const int n = sim->time_index;
+  const DcmHistory& history = satellite->itrf2body_transform_history();
+  if (sim->simulation_mode == kModeAuto && n > 0 &&
+      history.size() >= static_cast<std::size_t>(n)) {
+    return history.At(static_cast<std::size_t>(n - 1));
+  }
+  return satellite->itrf2body_transform();
+}
+
+std::vector<Dcm> SatelliteScenario::Itrf2BodyTransformHistory(
+    std::int64_t asset_id) const {
+  Simulator* sim = simulator_.get();
+  EnsureSimulated(sim);
+
+  Satellite* satellite = internal::RequireSatellite(sim, asset_id);
+  const DcmHistory& history = satellite->itrf2body_transform_history();
+  const int n = sim->time_index;
+  const std::size_t cols = n <= 0 ? 0 : std::min(history.size(), static_cast<std::size_t>(n));
+  std::vector<Dcm> out(cols);
+  for (std::size_t i = 0; i < cols; ++i) {
+    out[i] = history.At(i);
+  }
+  return out;
 }
 
 }  // namespace scenario

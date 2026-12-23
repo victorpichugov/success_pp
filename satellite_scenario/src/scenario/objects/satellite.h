@@ -145,10 +145,15 @@ class Satellite {
 
   // Физические свойства (so_satellite.jl: physicalProperties / setters)
   double mass() const { return mass_; }
+  double& mass_ref() { return mass_; }
   double drag_coefficient() const { return drag_coefficient_; }
+  double& drag_coefficient_ref() { return drag_coefficient_; }
   double drag_area() const { return drag_area_; }
+  double& drag_area_ref() { return drag_area_; }
   double reflectivity_coefficient() const { return reflectivity_coefficient_; }
+  double& reflectivity_coefficient_ref() { return reflectivity_coefficient_; }
   double srp_area() const { return srp_area_; }
+  double& srp_area_ref() { return srp_area_; }
   void set_mass(double value);
   void set_drag_coefficient(double value);
   void set_drag_area(double value);

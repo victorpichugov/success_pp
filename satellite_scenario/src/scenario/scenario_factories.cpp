@@ -554,14 +554,17 @@ std::vector<std::shared_ptr<Satellite>> SatelliteScenario::satellites(
   return satellites;
 }
 
+// Julia: _broadcast_param(value::Real, n) = fill(value, n) — скаляры
+// broadcast'ятся на все N спутников (_scalar_param, so_satellite_scenario.jl:848).
 std::vector<std::shared_ptr<Satellite>> SatelliteScenario::satellites(
     const std::vector<double>& semi_major_axis, double eccentricity, double inclination,
     double raan, double argument_of_periapsis, double true_anomaly_at_epoch,
     const SatelliteOptions& options) {
-  return satellites(semi_major_axis, std::vector<double>{eccentricity},
-                    std::vector<double>{inclination}, std::vector<double>{raan},
-                    std::vector<double>{argument_of_periapsis},
-                    std::vector<double>{true_anomaly_at_epoch}, options);
+  const std::size_t n = semi_major_axis.size();
+  return satellites(semi_major_axis, std::vector<double>(n, eccentricity),
+                    std::vector<double>(n, inclination), std::vector<double>(n, raan),
+                    std::vector<double>(n, argument_of_periapsis),
+                    std::vector<double>(n, true_anomaly_at_epoch), options);
 }
 
 // === satellite(scenario, propagator::Union{TBK, SGP4, SDP4, Ephemeris, GPS}) ===
@@ -877,6 +880,13 @@ std::shared_ptr<GroundStation> SatelliteScenario::groundStation(
   MarkNeedToSimulate();
   return simulator_->ground_stations[static_cast<std::size_t>(
       simulator_->FindGroundStationIndex(id))];
+}
+
+// === groundStation(scenario; kwargs...) (groundStation.jl:1-14) ===
+// Julia: координаты по умолчанию 42.3001, -71.3504 (get(options, :Latitude, ...)).
+std::shared_ptr<GroundStation> SatelliteScenario::groundStation(
+    const GroundStationOptions& options) {
+  return groundStation(42.3001, -71.3504, options);
 }
 
 // === groundStation(scenario, lat::AbstractArray, lon::AbstractArray; ...) ===
@@ -1523,11 +1533,12 @@ std::vector<SemAlmanacRecord> ReadSemAlmanac(const std::string& file) {
   std::vector<int> elements_per_block;
   SemSplit(text, &tokens, &elements_per_block);
 
-  // Julia: numElementsPerBlock[1] (первый элемент — служебный 0) должен быть 3 или 4.
-  if (elements_per_block.size() < 2) {
+  // Julia: numElementsPerBlock[1] (1-базовый индекс = C++ [0]) должен быть
+  // 3 или 4 — размер заголовочного блока.
+  if (elements_per_block.empty()) {
     throw ScenarioError("Invalid header in SEM almanac file");
   }
-  const int header_elements = elements_per_block[1];
+  const int header_elements = elements_per_block[0];
   if (header_elements != 3 && header_elements != 4) {
     throw ScenarioError("Invalid header in SEM almanac file");
   }
@@ -1541,16 +1552,18 @@ std::vector<SemAlmanacRecord> ReadSemAlmanac(const std::string& file) {
   }
 
   // gpsWeekNum/gpsTimeOfApplicability — элементы 2 и 3 заголовка
-  // (filetextSplit[numElementsPerBlock[1] - 1], [numElementsPerBlock[1]]).
+  // (filetextSplit[numElementsPerBlock[1] - 1], [numElementsPerBlock[1]]):
+  // Julia 1-базовые индексы -> C++ 0-базовые (-1).
   const int gps_week_number =
       ParseIntOrThrow(tokens[static_cast<std::size_t>(header_elements) - 2], "GPSWeekNumber");
   const int gps_time_of_applicability =
       ParseIntOrThrow(tokens[static_cast<std::size_t>(header_elements) - 1],
                       "GPSTimeOfApplicability");
 
-  // Индексы блоков из 14 элементов (numElementsPerBlock[2:end] .== 14).
+  // Индексы блоков из 14 элементов (numElementsPerBlock[2:end] .== 14):
+  // C++ [1:] (пропускаем заголовочный блок [0]).
   std::vector<int> record_block_indices;
-  for (std::size_t block = 2; block < elements_per_block.size(); ++block) {
+  for (std::size_t block = 1; block < elements_per_block.size(); ++block) {
     if (elements_per_block[block] == kSemFieldCount) {
       record_block_indices.push_back(static_cast<int>(block));
     }
@@ -1563,9 +1576,10 @@ std::vector<SemAlmanacRecord> ReadSemAlmanac(const std::string& file) {
   std::vector<SemAlmanacRecord> records;
   for (const int block_index : record_block_indices) {
     // index = sum(numElementsPerBlock[1:idxRecordsToPopulate[i]]) + j
-    // (Julia 1-базовые); tokens 0-базовый: -1.
+    // (Julia 1-базовые; idxRecordsToPopulate — индексы в numElementsPerBlock[2:end],
+    // поэтому sum захватывает блоки до записываемого: [0..block_index-1]).
     int sum = 0;
-    for (int block = 1; block <= block_index; ++block) {
+    for (int block = 0; block < block_index; ++block) {
       sum += elements_per_block[static_cast<std::size_t>(block)];
     }
     SemAlmanacRecord record;
@@ -1573,7 +1587,7 @@ std::vector<SemAlmanacRecord> ReadSemAlmanac(const std::string& file) {
     record.gps_week_number = week;
     record.gps_time_of_applicability = gps_time_of_applicability;
     for (int j = 1; j <= kSemFieldCount; ++j) {
-      const std::size_t token_index = static_cast<std::size_t>(sum + j) - 1;
+      const std::size_t token_index = static_cast<std::size_t>(sum + j - 1);
       if (token_index >= tokens.size()) {
         throw ScenarioError("Invalid SEM almanac record");
       }
@@ -1645,8 +1659,12 @@ int GimbalParentType(int parent_type) {
 // _tle_is_deep_space: MeanMotion[rev/day] * 240 < 1440/225.
 // TleFields.mean_motion — rad/min: rev/day = mean_motion * 60 / (2*pi).
 bool TleIsDeepSpace(const TleFields& tle) {
-  const double rev_per_day = tle.mean_motion * 60.0 / (2.0 * M_PI);
-  return rev_per_day * kSscTleMeanMotionRevPerDay < kSscDeepSpaceMeanMotion;
+  // Julia: _tle_is_deep_space(tle) = TLE.MeanMotion * 240 < 1440/225, где
+  // TLE.MeanMotion = rev/day/240 (tleread.jl, usingDegrees) -> условие
+  // эквивалентно rev/day < 1440/225. C++ mean_motion в rad/min =
+  // rev/day * 2pi/1440 -> rev/day = mean_motion * 1440/(2pi).
+  const double rev_per_day = tle.mean_motion * 1440.0 / (2.0 * M_PI);
+  return rev_per_day < kSscDeepSpaceMeanMotion;
 }
 
 }  // namespace scenario

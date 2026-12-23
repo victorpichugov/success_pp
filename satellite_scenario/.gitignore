@@ -1,0 +1,17 @@
+# Артефакты сборки
+build/
+Testing/
+*.o
+*.a
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ОС
+.DS_Store
+Thumbs.db

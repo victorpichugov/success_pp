@@ -53,8 +53,10 @@ TwoBodyKeplerian::TwoBodyKeplerian(const Options& options) {
       (eccentric_anomaly_at_initial_time -
        e * std::sin(eccentric_anomaly_at_initial_time)) /
       mean_motion_;
+  // Julia: InitialTime - Second(round(Int, periapsisTimeToInitialTime)) —
+  // округление до целых секунд.
   periapsis_time_before_initial_time_ = initial_time_ -
-      SecondsToMs(periapsis_time_to_initial_time);
+      Seconds(static_cast<std::int64_t>(std::llround(periapsis_time_to_initial_time)));
 
   periapsis_ = a * (1 - e);
   apoapsis_ = a * (1 + e);

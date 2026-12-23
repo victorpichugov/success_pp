@@ -37,6 +37,10 @@
 
 namespace scenario {
 
+// Aliases для длинных имён (снижение предупреждений风格-литера Yandex C++ Style)
+using NameOpt = std::optional<std::string>;
+using Name = std::string;
+
 // so_satellite_scenario.jl: SimulationStatus(scenario) — символ Julia.
 enum class ScenarioSimulationStatus {
   kNotStarted,
@@ -83,7 +87,7 @@ struct SatelliteOptions {
   double srp_area = 1.0;
   int pointing_mode = kPointingNadir;
   std::int64_t pointing_target_id = 0;
-  std::optional<std::string> name;
+  NameOpt name;
   std::optional<CoordinateAxes> coordinate_axes;
   std::optional<Rgb> marker_color;
   std::optional<double> marker_size;
@@ -100,7 +104,7 @@ struct SatelliteOptions {
 struct GroundStationOptions {
   double altitude = 0.0;
   double min_elevation_angle = 0.0;
-  std::optional<std::string> name;
+  NameOpt name;
   std::optional<CoordinateAxes> coordinate_axes;
   std::optional<Rgb> marker_color;
   std::optional<double> marker_size;
@@ -112,7 +116,7 @@ struct GroundStationOptions {
 struct GimbalOptions {
   Vec3 mounting_location;
   Vec3 mounting_angles;
-  std::optional<std::string> name;
+  NameOpt name;
 };
 
 // so_satellite_scenario.jl: _CONICAL_SENSOR_OPTIONS (значения по умолчанию —
@@ -161,7 +165,7 @@ struct EclipseScenarioOptions {
 
 struct PlatformOptions {
   std::optional<DateTime> start_time;
-  std::optional<std::string> name;
+  NameOpt name;
   std::optional<CoordinateAxes> coordinate_axes;
   std::optional<Rgb> marker_color;
   std::optional<double> marker_size;
@@ -201,7 +205,7 @@ MountedObjectRef AssetRefOf(const Platform& object);
 
 // so_satellite_scenario.jl: OMM -> TLE (_omm_as_tle).
 struct OmmRecord {
-  std::string name;
+  Name name;
   std::int64_t satellite_catalog_number = 0;
   DateTime epoch;
   double bstar = 0.0;
@@ -360,6 +364,10 @@ class SatelliteScenario {
   // === groundStation(...) ===
   std::shared_ptr<GroundStation> groundStation(
       double latitude, double longitude, const GroundStationOptions& options = {});
+  // groundStation(scenario) / groundStation(scenario; Altitude = ...) — Julia
+  // kwargs-фабрика: координаты по умолчанию 42.3001, -71.3504
+  // (groundStation.jl:5-6).
+  std::shared_ptr<GroundStation> groundStation(const GroundStationOptions& options = {});
   std::vector<std::shared_ptr<GroundStation>> groundStations(
       const std::vector<double>& latitude, const std::vector<double>& longitude,
       const std::vector<double>& altitude,
@@ -449,6 +457,50 @@ class SatelliteScenario {
                      const std::string& coordinate_frame = "inertial") const;
   AssetStates States(std::int64_t asset_id, const DateTime& time,
                      const std::string& coordinate_frame = "inertial") const;
+
+  // === states(scenario, [id1, id2, ...]; CoordinateFrame) (so_satellite.jl:
+  // states(obj, refs::AbstractVector)) — позиции/скорости 3 x n x m. ===
+  struct MultiAssetStates {
+    // position/velocity[r, c, k] — 3D-выдача (Julia Array{Float64,3} 3 x n x m).
+    Matrix position;   // 3 x n
+    Matrix velocity;   // 3 x n
+    // Копии pos/vel каждого актива в порядке ids (для проверок как в Julia).
+    std::vector<AssetStates> assets;
+    std::vector<DateTime> time;
+  };
+  MultiAssetStates States(const std::vector<std::int64_t>& ids,
+                          const std::string& coordinate_frame = "inertial") const;
+
+  // === physicalProperties / updatePhysicalProperties (so_satellite.jl) ===
+  // physicalProperties(scenario, id) — снимок Mass/DragCoefficient/DragArea/
+  // ReflectivityCoefficient/SRPArea; updatePhysicalProperties — с валидацией и
+  // MarkNeedToSimulate (только при изменении значений).
+  struct PhysicalPropertiesSnapshot {
+    double mass = 4.0;
+    double drag_coefficient = 2.179;
+    double drag_area = 1.0;
+    double reflectivity_coefficient = 1.8;
+    double srp_area = 1.0;
+  };
+  PhysicalPropertiesSnapshot PhysicalProperties(std::int64_t asset_id) const;
+  PhysicalPropertiesSnapshot UpdatePhysicalProperties(
+      std::int64_t asset_id, std::optional<double> mass,
+      std::optional<double> drag_coefficient, std::optional<double> drag_area,
+      std::optional<double> reflectivity_coefficient, std::optional<double> srp_area);
+
+  // === pointAt (so_satellite.jl: _point_at / pointAt(sat, ...)) ===
+  // Возвращает ID спутника (Julia: _object_by_id(sim, id) === sat).
+  std::int64_t PointAt(std::int64_t asset_id, std::int64_t target_id);
+  void PointAt(std::int64_t asset_id, const std::vector<double>& lat_lon_alt);
+  void PointAt(std::int64_t asset_id, const std::string& mode);
+
+  // === attitude / attitudeHistory / itrf2BodyTransform / itrf2BodyTransformHistory
+  // (so_satellite.jl, objectStateHistory.jl: _object_attitude_history /
+  // _object_current_attitude / _object_transform_history / _object_current_transform)
+  Vec3 Attitude(std::int64_t asset_id) const;
+  Matrix AttitudeHistory(std::int64_t asset_id) const;
+  Dcm Itrf2BodyTransform(std::int64_t asset_id) const;
+  std::vector<Dcm> Itrf2BodyTransformHistory(std::int64_t asset_id) const;
 
   // Доступ к таблицам CIP (нужен эфемеридным фабрикам).
   void SetCipTables(const CipTables& cip_tables);
